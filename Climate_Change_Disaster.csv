@@ -1,0 +1,661 @@
+disno,disaster_group,disaster_subgroup,disaster_type,disaster_subtype,iso,country,subregion,region,start_year,start_month,total_deaths,total_affected,total_economic_loss,cpi
+2026-0305-AFG,Natural,Hydrological,Flood,Flood (General),AFG,Afghanistan,Southern Asia,Asia,2026,4.0,18.0,73309.0,0.0,
+2025-9122-SOM,Natural,Climatological,Drought,Drought,SOM,Somalia,Sub-Saharan Africa,Africa,2025,1.0,0.0,6500000.0,0.0,100.0
+1988-0424-VEN,Natural,Meteorological,Storm,Tropical cyclone,VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean,South America,2026,9.0,5.0,0.0,0.0,
+2026-0310-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2026,5.0,6.0,79000.0,0.0,
+2025-0647-GNQ,Natural,Hydrological,Flood,Flood (General),GNQ,Equatorial Guinea,Sub-Saharan Africa,Africa,2025,8.0,0.0,23115.0,0.0,100.0
+2025-0161-ARG,Natural,Hydrological,Flood,Flood (General),ARG,Argentina,Latin America and the Caribbean,South America,2025,3.0,125.0,236700.0,375000.0,100.0
+2026-0353-AFG,Natural,Hydrological,Flood,Flood (General),AFG,Afghanistan,Southern Asia,Asia,2026,5.0,28.0,3260.0,0.0,
+2026-0417-ECU,Natural,Hydrological,Flood,Flood (General),ECU,Ecuador,Latin America and the Caribbean,South America,2026,7.0,18.0,188.0,0.0,
+2026-0087-PRT,Natural,Meteorological,Storm,Storm (General),PRT,Portugal,Southern Europe,Europe,2026,2.0,1.0,0.0,0.0,
+2026-0253-GNB,Natural,Climatological,Wildfire,Wildfire (General),GNB,Guinea-Bissau,Sub-Saharan Africa,Africa,2026,3.0,0.0,2051.0,0.0,
+2026-0069-PRT,Natural,Meteorological,Storm,Storm (General),PRT,Portugal,Southern Europe,Europe,2026,2.0,1.0,0.0,0.0,
+2026-0087-MAR,Natural,Meteorological,Storm,Storm (General),MAR,Morocco,Northern Africa,Africa,2026,2.0,5.0,300.0,0.0,
+2026-0125-FRA,Natural,Hydrological,Flood,Flood (General),FRA,France,Western Europe,Europe,2026,2.0,1.0,6000.0,0.0,
+2026-0330-IND,Natural,Meteorological,Storm,Lightning/Thunderstorms,IND,India,Southern Asia,Asia,2026,5.0,122.0,1194.0,0.0,
+2026-0093-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2026,2.0,7.0,645612.0,0.0,
+2026-0256-BWA,Natural,Hydrological,Flood,Flood (General),BWA,Botswana,Sub-Saharan Africa,Africa,2026,4.0,0.0,7829.0,0.0,
+2026-0275-BGD,Natural,Meteorological,Storm,Lightning/Thunderstorms,BGD,Bangladesh,Southern Asia,Asia,2026,4.0,12.0,11.0,0.0,
+2026-0069-MAR,Natural,Meteorological,Storm,Storm (General),MAR,Morocco,Northern Africa,Africa,2026,2.0,6.0,6000000.0,0.0,
+2026-0087-ESP,Natural,Meteorological,Storm,Storm (General),ESP,Spain,Southern Europe,Europe,2026,2.0,1.0,0.0,0.0,
+2026-0237-RUS,Natural,Hydrological,Flood,Flood (General),RUS,Russian Federation,Eastern Europe,Europe,2026,4.0,6.0,1500000.0,0.0,
+2026-0323-ZAF,Natural,Hydrological,Flood,Flood (General),ZAF,South Africa,Sub-Saharan Africa,Africa,2026,5.0,10.0,41635.0,0.0,
+2026-0343-CHN,Natural,Hydrological,Flood,Flood (General),CHN,China,Eastern Asia,Asia,2026,5.0,42.0,61500.0,0.0,
+2026-0442-CHN,Natural,Hydrological,Mass movement,Landslide (wet),CHN,China,Eastern Asia,Asia,2026,7.0,21.0,0.0,0.0,
+2026-0389-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2026,6.0,3.0,25995.0,0.0,
+2025-1054-CHL,Natural,Climatological,Wildfire,Forest fire,CHL,Chile,Latin America and the Caribbean,South America,2025,12.0,23.0,22033.0,400000.0,100.0
+2026-0026-USA,Natural,Meteorological,Storm,Blizzard/Winter storm,USA,United States of America,Northern America,North America,2026,1.0,115.0,34.0,0.0,
+2026-0349-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2026,6.0,0.0,0.0,0.0,
+2026-0001-MEX,Natural,Geophysical,Earthquake,Ground movement,MEX,Mexico,Latin America and the Caribbean,North America,2026,1.0,1.0,16152.0,0.0,
+2026-0383-MEX,Natural,Meteorological,Storm,Tropical cyclone,MEX,Mexico,Latin America and the Caribbean,North America,2026,6.0,4.0,2400.0,0.0,
+2026-0018-AUS,Natural,Climatological,Wildfire,Wildfire (General),AUS,Australia,Australia and New Zealand,Oceania,2026,1.0,1.0,780.0,0.0,
+2026-0257-GUM,Natural,Meteorological,Storm,Tropical cyclone,GUM,Guam,Micronesia,Oceania,2026,4.0,2.0,0.0,0.0,
+2026-0257-MNP,Natural,Meteorological,Storm,Tropical cyclone,MNP,Northern Mariana Islands,Micronesia,Oceania,2026,4.0,6.0,0.0,0.0,
+2026-0284-USA,Natural,Meteorological,Storm,Tornado,USA,United States of America,Northern America,North America,2026,4.0,2.0,136.0,0.0,
+2026-0157-GRC,Natural,Geophysical,Earthquake,Ground movement,GRC,Greece,Southern Europe,Europe,2026,3.0,0.0,420.0,0.0,
+2026-0054-PAK,Natural,Geophysical,Earthquake,Ground movement,PAK,Pakistan,Southern Asia,Asia,2026,1.0,1.0,152.0,0.0,
+2025-0612-TUR,Natural,Meteorological,Extreme temperature,Heat wave,TUR,Turkiye,Western Asia,Asia,2025,4.0,17.0,0.0,0.0,100.0
+1995-0275-NPL,Natural,Meteorological,Storm,Tropical cyclone,NPL,Nepal,Southern Asia,Asia,2026,11.0,63.0,0.0,0.0,
+2025-0977-IDN,Natural,Meteorological,Storm,Tropical cyclone,IDN,Indonesia,South-eastern Asia,Asia,2025,11.0,1345.0,3870000.0,4000000.0,100.0
+2025-0870-PHL,Natural,Geophysical,Earthquake,Ground movement,PHL,Philippines,South-eastern Asia,Asia,2025,10.0,10.0,1124781.0,0.0,100.0
+2026-0499-CHL,Natural,Meteorological,Storm,Storm (General),CHL,Chile,Latin America and the Caribbean,South America,2026,7.0,2.0,16500.0,0.0,
+2026-0112-USA,Natural,Hydrological,Mass movement,Avalanche (wet),USA,United States of America,Northern America,North America,2026,2.0,9.0,6.0,0.0,
+2026-0154-USA,Natural,Meteorological,Storm,Tornado,USA,United States of America,Northern America,North America,2026,3.0,8.0,15.0,0.0,
+2026-0443-BGD,Natural,Hydrological,Flood,Flood (General),BGD,Bangladesh,Southern Asia,Asia,2026,7.0,59.0,1280039.0,0.0,
+2026-0427-DZA,Natural,Climatological,Wildfire,Wildfire (General),DZA,Algeria,Northern Africa,Africa,2026,7.0,6.0,10000.0,0.0,
+2026-0164-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2026,3.0,1.0,0.0,0.0,
+2025-0969-VNM,Natural,Hydrological,Flood,Flood (General),VNM,Viet Nam,South-eastern Asia,Asia,2025,11.0,108.0,808603.0,345351.0,100.0
+2025-1083-MOZ,Natural,Hydrological,Flood,Flood (General),MOZ,Mozambique,Sub-Saharan Africa,Africa,2025,12.0,201.0,724422.0,220000.0,100.0
+2025-1083-ZAF,Natural,Hydrological,Flood,Flood (General),ZAF,South Africa,Sub-Saharan Africa,Africa,2025,12.0,39.0,19705.0,0.0,100.0
+2025-0462-MKD,Natural,Meteorological,Extreme temperature,Heat wave,MKD,North Macedonia,Southern Europe,Europe,2025,7.0,0.0,0.0,0.0,100.0
+2025-0652-FRA,Natural,Climatological,Wildfire,Wildfire (General),FRA,France,Western Europe,Europe,2025,8.0,1.0,133.0,0.0,100.0
+2025-1102-IND,Natural,Meteorological,Extreme temperature,Heat wave,IND,India,Southern Asia,Asia,2025,4.0,84.0,0.0,0.0,100.0
+2025-0477-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2025,6.0,0.0,170.0,10000.0,100.0
+2025-0508-ESP,Natural,Climatological,Wildfire,Wildfire (General),ESP,Spain,Southern Europe,Europe,2025,7.0,1.0,18004.0,0.0,100.0
+2025-0676-ESP,Natural,Climatological,Wildfire,Wildfire (General),ESP,Spain,Southern Europe,Europe,2025,8.0,4.0,44.0,0.0,100.0
+2025-1102-PAK,Natural,Meteorological,Extreme temperature,Heat wave,PAK,Pakistan,Southern Asia,Asia,2025,4.0,0.0,1105.0,0.0,100.0
+2025-0255-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,4.0,10.0,6665.0,0.0,100.0
+2026-0002-ZAF,Natural,Meteorological,Storm,Lightning/Thunderstorms,ZAF,South Africa,Sub-Saharan Africa,Africa,2026,1.0,2.0,150.0,0.0,
+2025-0462-SRB,Natural,Meteorological,Extreme temperature,Heat wave,SRB,Serbia,Southern Europe,Europe,2025,7.0,0.0,0.0,0.0,100.0
+2025-0497-FRA,Natural,Climatological,Wildfire,Wildfire (General),FRA,France,Western Europe,Europe,2025,7.0,0.0,350.0,10000.0,100.0
+2025-0462-BIH,Natural,Meteorological,Extreme temperature,Heat wave,BIH,Bosnia and Herzegovina,Southern Europe,Europe,2025,7.0,0.0,0.0,0.0,100.0
+2025-0429-GRC,Natural,Climatological,Wildfire,Forest fire,GRC,Greece,Southern Europe,Europe,2025,6.0,0.0,60.0,0.0,100.0
+2025-0462-ALB,Natural,Meteorological,Extreme temperature,Heat wave,ALB,Albania,Southern Europe,Europe,2025,4.0,0.0,0.0,0.0,100.0
+2026-0558-FRA,Natural,Meteorological,Storm,Tornado,FRA,France,Western Europe,Europe,2026,8.0,2.0,1038.0,0.0,
+2026-0207-YEM,Natural,Meteorological,Storm,Severe weather,YEM,Yemen,Western Asia,Asia,2026,3.0,73.0,132144.0,0.0,
+2026-0415-JPN,Natural,Meteorological,Storm,Tropical cyclone,JPN,Japan,Eastern Asia,Asia,2026,7.0,0.0,0.0,0.0,
+2026-0415-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2026,7.0,36.0,654000.0,0.0,
+2026-0415-TWN,Natural,Meteorological,Storm,Tropical cyclone,TWN,Taiwan (Province of China),Eastern Asia,Asia,2026,7.0,0.0,134.0,0.0,
+2026-0554-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2026,8.0,0.0,148.0,0.0,
+2025-0018-ETH,Natural,Geophysical,Earthquake,Ground movement,ETH,Ethiopia,Sub-Saharan Africa,Africa,2025,1.0,2.0,99952.0,0.0,100.0
+2026-0504-GRC,Natural,Climatological,Wildfire,Forest fire,GRC,Greece,Southern Europe,Europe,2026,7.0,2.0,300.0,0.0,
+2026-0468-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2026,7.0,74.0,1144733.0,0.0,
+2026-0415-CHN,Natural,Meteorological,Storm,Tropical cyclone,CHN,China,Eastern Asia,Asia,2026,7.0,0.0,0.0,0.0,
+2026-0552-GIN,Natural,Hydrological,Mass movement,Landslide (wet),GIN,Guinea,Sub-Saharan Africa,Africa,2026,8.0,36.0,1633.0,0.0,
+2026-0564-DZA,Natural,Climatological,Wildfire,Wildfire (General),DZA,Algeria,Northern Africa,Africa,2026,8.0,12.0,54.0,0.0,
+2026-0290-JPN,Natural,Geophysical,Earthquake,Ground movement,JPN,Japan,Eastern Asia,Asia,2026,7.0,38.0,63463.0,0.0,
+2026-0415-GUM,Natural,Meteorological,Storm,Tropical cyclone,GUM,Guam,Micronesia,Oceania,2026,7.0,0.0,4.0,0.0,
+2026-0486-MEX,Natural,Geophysical,Earthquake,Ground movement,MEX,Mexico,Latin America and the Caribbean,North America,2026,7.0,0.0,1218.0,0.0,
+2026-0529-USA,Natural,Meteorological,Storm,Tropical cyclone,USA,United States of America,Northern America,North America,2026,8.0,3.0,300.0,0.0,
+2026-0418-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2026,7.0,13.0,0.0,0.0,
+2026-0563-CHN,Natural,Hydrological,Flood,Flash flood,CHN,China,Eastern Asia,Asia,2026,8.0,562.0,0.0,0.0,
+2026-0525-HRV,Natural,Climatological,Wildfire,Forest fire,HRV,Croatia,Southern Europe,Europe,2026,8.0,1.0,220.0,0.0,
+2026-0627-NPL,Natural,Hydrological,Flood,Flood (General),NPL,Nepal,Southern Asia,Asia,2026,9.0,45.0,6015.0,0.0,
+2026-0627-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2026,9.0,62.0,1000.0,0.0,
+2026-0395-VEN,Natural,Geophysical,Earthquake,Ground movement,VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean,South America,2026,6.0,6509.0,9764647.0,0.0,
+2026-0467-FRA,Natural,Climatological,Wildfire,Wildfire (General),FRA,France,Western Europe,Europe,2026,7.0,0.0,2886.0,0.0,
+2026-0621-JPN,Natural,Meteorological,Storm,Tropical cyclone,JPN,Japan,Eastern Asia,Asia,2026,9.0,19.0,4559.0,0.0,
+2026-0134-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2026,2.0,73.0,10000.0,0.0,
+2026-0325-URY,Natural,Meteorological,Storm,Severe weather,URY,Uruguay,Latin America and the Caribbean,South America,2026,5.0,0.0,3291.0,0.0,
+2026-0372-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2026,5.0,0.0,231.0,0.0,
+2026-0569-BOL,Natural,Meteorological,Extreme temperature,Severe winter conditions,BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,South America,2026,8.0,3.0,330000.0,0.0,
+2026-0624-THA,Natural,Hydrological,Flood,Flood (General),THA,Thailand,South-eastern Asia,Asia,2026,9.0,72.0,5840000.0,0.0,
+2026-0324-USA,Natural,Meteorological,Storm,Tornado,USA,United States of America,Northern America,North America,2026,5.0,0.0,1517.0,0.0,
+2026-0539-BRA,Natural,Meteorological,Storm,Storm (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,8.0,1.0,2691.0,0.0,
+2026-0684-PER,Natural,Geophysical,Earthquake,Ground movement,PER,Peru,Latin America and the Caribbean,South America,2026,8.0,0.0,1995.0,0.0,
+2026-0629-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2026,9.0,5.0,68643.0,0.0,
+2026-0570-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2026,8.0,0.0,497.0,0.0,
+2025-0256-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,4.0,25.0,998.0,4550000.0,100.0
+2025-1039-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,12.0,2.0,1202.0,200000.0,100.0
+2026-0130-PHL,Natural,Hydrological,Mass movement,Landslide (wet),PHL,Philippines,South-eastern Asia,Asia,2026,2.0,7.0,1139.0,0.0,
+2026-0634-BRA,Natural,Meteorological,Storm,Storm (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,9.0,0.0,10400.0,0.0,
+2026-0322-THA,Natural,Meteorological,Storm,Severe weather,THA,Thailand,South-eastern Asia,Asia,2026,5.0,0.0,2600.0,0.0,
+2025-0150-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,3.0,5.0,78006.0,0.0,100.0
+2025-0404-NGA,Natural,Hydrological,Flood,Flood (General),NGA,Nigeria,Sub-Saharan Africa,Africa,2025,5.0,1100.0,20200.0,0.0,100.0
+2025-0793-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,9.0,11.0,690000.0,300000.0,100.0
+2026-0634-URY,Natural,Meteorological,Storm,Storm (General),URY,Uruguay,Latin America and the Caribbean,South America,2026,9.0,0.0,0.0,0.0,
+2026-0646-PRY,Natural,Meteorological,Storm,Hail,PRY,Paraguay,Latin America and the Caribbean,South America,2026,10.0,0.0,240.0,0.0,
+2025-0132-ECU,Natural,Meteorological,Storm,Severe weather,ECU,Ecuador,Latin America and the Caribbean,South America,2025,1.0,55.0,189298.0,0.0,100.0
+2025-0158-MWI,Natural,Meteorological,Storm,Tropical cyclone,MWI,Malawi,Sub-Saharan Africa,Africa,2025,3.0,3.0,20015.0,0.0,100.0
+2025-0194-MYS,Natural,Hydrological,Flood,Flood (General),MYS,Malaysia,South-eastern Asia,Asia,2025,3.0,0.0,11071.0,0.0,100.0
+2026-0069-ESP,Natural,Meteorological,Storm,Storm (General),ESP,Spain,Southern Europe,Europe,2026,2.0,2.0,0.0,0.0,
+2026-0410-CIV,Natural,Hydrological,Flood,Flood (General),CIV,Côte d’Ivoire,Sub-Saharan Africa,Africa,2026,5.0,59.0,3648.0,0.0,
+2026-0625-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2026,9.0,1.0,4.0,0.0,
+2026-0688-PRY,Natural,Hydrological,Flood,Flood (General),PRY,Paraguay,Latin America and the Caribbean,South America,2026,10.0,1.0,12600.0,0.0,
+2026-0702-CHN,Natural,Geophysical,Earthquake,Ground movement,CHN,China,Eastern Asia,Asia,2026,10.0,16.0,1082.0,0.0,
+2025-0199-PER,Natural,Hydrological,Flood,Flood (General),PER,Peru,Latin America and the Caribbean,South America,2025,3.0,0.0,7966.0,0.0,100.0
+2025-0434-USA,Natural,Hydrological,Flood,Flash flood,USA,United States of America,Northern America,North America,2025,6.0,7.0,74.0,1250000.0,100.0
+2025-0623-CHN,Natural,Hydrological,Flood,Flood (General),CHN,China,Eastern Asia,Asia,2025,7.0,91.0,300000.0,5800000.0,100.0
+2026-0006-AFG,Natural,Hydrological,Flood,Flash flood,AFG,Afghanistan,Southern Asia,Asia,2026,1.0,17.0,14711.0,0.0,
+2026-0033-TUN,Natural,Hydrological,Flood,Flash flood,TUN,Tunisia,Northern Africa,Africa,2026,1.0,5.0,25000.0,0.0,
+2026-0068-COL,Natural,Meteorological,Storm,Severe weather,COL,Colombia,Latin America and the Caribbean,South America,2026,1.0,18.0,150000.0,0.0,
+2025-0048-ITA,Natural,Meteorological,Storm,Storm (General),ITA,Italy,Southern Europe,Europe,2025,1.0,0.0,0.0,0.0,100.0
+2025-0379-ARG,Natural,Hydrological,Flood,Flash flood,ARG,Argentina,Latin America and the Caribbean,South America,2025,5.0,4.0,250000.0,0.0,100.0
+2025-0427-COL,Natural,Hydrological,Mass movement,Landslide (wet),COL,Colombia,Latin America and the Caribbean,South America,2025,6.0,26.0,1515.0,0.0,100.0
+2026-0098-ESP,Natural,Meteorological,Storm,Storm (General),ESP,Spain,Southern Europe,Europe,2026,2.0,2.0,90.0,0.0,
+2026-0144-DOM,Natural,Hydrological,Flood,Flood (General),DOM,Dominican Republic,Latin America and the Caribbean,North America,2026,2.0,0.0,16120.0,0.0,
+2026-0503-ETH,Natural,Hydrological,Mass movement,Landslide (wet),ETH,Ethiopia,Sub-Saharan Africa,Africa,2026,8.0,14.0,5.0,0.0,
+2026-0659-TUR,Natural,Hydrological,Flood,Flood (General),TUR,Turkiye,Western Asia,Asia,2026,10.0,8.0,3000.0,0.0,
+2025-0481-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,6.0,0.0,27632.0,0.0,100.0
+2025-9222-KEN,Natural,Climatological,Drought,Drought,KEN,Kenya,Sub-Saharan Africa,Africa,2025,1.0,0.0,2150000.0,0.0,100.0
+2026-0033-DZA,Natural,Hydrological,Flood,Flash flood,DZA,Algeria,Northern Africa,Africa,2026,1.0,1.0,10000.0,0.0,
+2026-0136-USA,Natural,Meteorological,Storm,Blizzard/Winter storm,USA,United States of America,Northern America,North America,2026,2.0,2.0,0.0,0.0,
+2026-0309-BRA,Natural,Hydrological,Flood,Flood (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,4.0,8.0,34000.0,0.0,
+2026-0645-ECU,Natural,Hydrological,Flood,Flood (General),ECU,Ecuador,Latin America and the Caribbean,South America,2026,10.0,0.0,2400.0,0.0,
+2025-0321-THA,Natural,Meteorological,Storm,Severe weather,THA,Thailand,South-eastern Asia,Asia,2025,4.0,1.0,7350.0,0.0,100.0
+2025-0303-ECU,Natural,Geophysical,Earthquake,Ground movement,ECU,Ecuador,Latin America and the Caribbean,South America,2025,4.0,0.0,8512.0,0.0,100.0
+2025-0443-ZAF,Natural,Hydrological,Flood,Flood (General),ZAF,South Africa,Sub-Saharan Africa,Africa,2025,6.0,88.0,1000.0,0.0,100.0
+2025-1049-PSE,Natural,Meteorological,Storm,Severe weather,PSE,State of Palestine,Western Asia,Asia,2025,12.0,18.0,235020.0,0.0,100.0
+2026-0415-MNP,Natural,Meteorological,Storm,Tropical cyclone,MNP,Northern Mariana Islands,Micronesia,Oceania,2026,7.0,0.0,0.0,0.0,
+2026-0634-ARG,Natural,Meteorological,Storm,Storm (General),ARG,Argentina,Latin America and the Caribbean,South America,2026,9.0,0.0,0.0,0.0,
+2026-0652-NPL,Natural,Hydrological,Flood,Flash flood,NPL,Nepal,Southern Asia,Asia,2026,10.0,5.0,650.0,0.0,
+2025-0475-ARM,Natural,Meteorological,Storm,Tornado,ARM,Armenia,Western Asia,Asia,2025,6.0,4.0,20000.0,0.0,100.0
+2025-0847-KHM,Natural,Hydrological,Flood,Flash flood,KHM,Cambodia,South-eastern Asia,Asia,2025,10.0,0.0,67000.0,0.0,100.0
+2026-0013-ARG,Natural,Climatological,Wildfire,Wildfire (General),ARG,Argentina,Latin America and the Caribbean,South America,2026,1.0,0.0,3001.0,0.0,
+2026-0615-BRA,Natural,Meteorological,Storm,Storm (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,9.0,6.0,21000.0,0.0,
+2025-0138-PER,Natural,Hydrological,Flood,Flood (General),PER,Peru,Latin America and the Caribbean,South America,2025,1.0,7.0,57000.0,0.0,100.0
+2025-0183-ITA,Natural,Hydrological,Flood,Flood (General),ITA,Italy,Southern Europe,Europe,2025,3.0,0.0,250.0,0.0,100.0
+2025-0439-PER,Natural,Geophysical,Earthquake,Ground movement,PER,Peru,Latin America and the Caribbean,South America,2025,6.0,2.0,639.0,0.0,100.0
+2026-0127-MNG,Natural,Meteorological,Storm,Blizzard/Winter storm,MNG,Mongolia,Eastern Asia,Asia,2026,2.0,5.0,39183.0,0.0,
+2026-0512-COL,Natural,Geophysical,Earthquake,Ground movement,COL,Colombia,Latin America and the Caribbean,South America,2026,8.0,440.0,871459.0,0.0,
+2026-0664-PER,Natural,Climatological,Wildfire,Wildfire (General),PER,Peru,Latin America and the Caribbean,South America,2026,6.0,6.0,853.0,0.0,
+2026-0148-IDN,Natural,Hydrological,Mass movement,Mudslide,IDN,Indonesia,South-eastern Asia,Asia,2026,3.0,4.0,0.0,0.0,
+2025-1039-CAN,Natural,Meteorological,Storm,Severe weather,CAN,Canada,Northern America,North America,2025,12.0,0.0,396.0,0.0,100.0
+2025-0716-CAF,Natural,Hydrological,Flood,Flood (General),CAF,Central African Republic,Sub-Saharan Africa,Africa,2025,8.0,0.0,2500.0,0.0,100.0
+2025-0270-IRQ,Natural,Meteorological,Storm,Sand/Dust storm,IRQ,Iraq,Western Asia,Asia,2025,4.0,0.0,2751.0,0.0,100.0
+2026-0014-ALB,Natural,Meteorological,Storm,Severe weather,ALB,Albania,Southern Europe,Europe,2026,1.0,1.0,2400.0,0.0,
+2026-0713-DOM,Natural,Hydrological,Flood,Flood (General),DOM,Dominican Republic,Latin America and the Caribbean,North America,2026,10.0,0.0,2670.0,0.0,
+2026-0648-NGA,Natural,Hydrological,Flood,Flood (General),NGA,Nigeria,Sub-Saharan Africa,Africa,2026,8.0,38.0,229596.0,0.0,
+2025-0127-AFG,Natural,Hydrological,Flood,Flash flood,AFG,Afghanistan,Southern Asia,Asia,2025,2.0,39.0,44.0,0.0,100.0
+2025-0246-IND,Natural,Meteorological,Storm,Severe weather,IND,India,Southern Asia,Asia,2025,4.0,102.0,0.0,0.0,100.0
+2025-0726-GIN,Natural,Meteorological,Storm,Severe weather,GIN,Guinea,Sub-Saharan Africa,Africa,2025,8.0,15.0,10.0,0.0,100.0
+2026-0043-JPN,Natural,Meteorological,Storm,Blizzard/Winter storm,JPN,Japan,Eastern Asia,Asia,2026,1.0,49.0,324.0,0.0,
+2026-0242-DOM,Natural,Hydrological,Flood,Flood (General),DOM,Dominican Republic,Latin America and the Caribbean,North America,2026,4.0,13.0,172002.0,0.0,
+2026-0444-CHN,Natural,Geophysical,Mass movement,Landslide (dry),CHN,China,Eastern Asia,Asia,2026,7.0,61.0,10.0,0.0,
+2026-0449-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2026,7.0,19.0,0.0,0.0,
+2026-0522-JPN,Natural,Hydrological,Flood,Flood (General),JPN,Japan,Eastern Asia,Asia,2026,8.0,10.0,205.0,0.0,
+2026-0458-AFG,Natural,Hydrological,Flood,Flash flood,AFG,Afghanistan,Southern Asia,Asia,2026,7.0,23.0,15405.0,0.0,
+2026-0451-PER,Natural,Geophysical,Earthquake,Ground movement,PER,Peru,Latin America and the Caribbean,South America,2026,7.0,6.0,23721.0,0.0,
+2026-0132-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2026,2.0,6.0,24699.0,0.0,
+2026-0098-FRA,Natural,Meteorological,Storm,Storm (General),FRA,France,Western Europe,Europe,2026,2.0,4.0,26.0,0.0,
+2025-0014-BRA,Natural,Hydrological,Mass movement,Landslide (wet),BRA,Brazil,Latin America and the Caribbean,South America,2025,1.0,27.0,3700.0,0.0,100.0
+2025-0109-MDG,Natural,Hydrological,Flood,Flood (General),MDG,Madagascar,Sub-Saharan Africa,Africa,2025,2.0,0.0,3688.0,0.0,100.0
+2025-0116-MYS,Natural,Hydrological,Flood,Flood (General),MYS,Malaysia,South-eastern Asia,Asia,2025,2.0,0.0,251.0,0.0,100.0
+2025-0389-CHN,Natural,Hydrological,Mass movement,Mudslide,CHN,China,Eastern Asia,Asia,2025,5.0,21.0,0.0,0.0,100.0
+2026-0108-MAR,Natural,Hydrological,Flood,Flood (General),MAR,Morocco,Northern Africa,Africa,2026,1.0,43.0,2000023.0,0.0,
+2026-0348-PHL,Natural,Geophysical,Earthquake,Ground movement,PHL,Philippines,South-eastern Asia,Asia,2026,6.0,112.0,1681339.0,0.0,
+2026-0526-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2026,8.0,111.0,479513.0,0.0,
+2026-0563-NPL,Natural,Hydrological,Flood,Flash flood,NPL,Nepal,Southern Asia,Asia,2026,8.0,6740.0,84537.0,0.0,
+2026-0706-JPN,Natural,Meteorological,Storm,Tropical cyclone,JPN,Japan,Eastern Asia,Asia,2026,10.0,0.0,2.0,0.0,
+2026-0706-TWN,Natural,Meteorological,Storm,Tropical cyclone,TWN,Taiwan (Province of China),Eastern Asia,Asia,2026,10.0,1.0,600.0,0.0,
+2026-0709-IND,Natural,Meteorological,Storm,Tropical cyclone,IND,India,Southern Asia,Asia,2026,10.0,3.0,155.0,0.0,
+2026-0084-COL,Natural,Hydrological,Flood,Flood (General),COL,Colombia,Latin America and the Caribbean,South America,2026,1.0,44.0,580003.0,0.0,
+2025-0987-ALB,Natural,Meteorological,Storm,Storm (General),ALB,Albania,Southern Europe,Europe,2025,11.0,1.0,420.0,0.0,100.0
+2026-0714-HTI,Natural,Hydrological,Flood,Flood (General),HTI,Haiti,Latin America and the Caribbean,North America,2026,10.0,13.0,59460.0,0.0,
+2025-0593-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,7.0,20.0,93516.0,183000.0,100.0
+2025-0567-COL,Natural,Hydrological,Flood,Flood (General),COL,Colombia,Latin America and the Caribbean,South America,2025,6.0,130.0,407957.0,0.0,100.0
+2025-0503-CHN,Natural,Meteorological,Storm,Severe weather,CHN,China,Eastern Asia,Asia,2025,7.0,0.0,450.0,0.0,100.0
+2025-0293-TUR,Natural,Geophysical,Earthquake,Ground movement,TUR,Turkiye,Western Asia,Asia,2025,4.0,0.0,236.0,100000.0,100.0
+2026-0707-COG,Natural,Hydrological,Flood,Flood (General),COG,Congo,Sub-Saharan Africa,Africa,2026,10.0,0.0,28135.0,0.0,
+2025-0071-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2025,2.0,0.0,365.0,0.0,100.0
+2025-0459-ESP,Natural,Climatological,Wildfire,Forest fire,ESP,Spain,Southern Europe,Europe,2025,7.0,2.0,14001.0,0.0,100.0
+2025-0679-CHN,Natural,Meteorological,Storm,Tropical cyclone,CHN,China,Eastern Asia,Asia,2025,8.0,0.0,0.0,0.0,100.0
+2025-0803-IND,Natural,Hydrological,Flood,Flash flood,IND,India,Southern Asia,Asia,2025,9.0,33.0,900.0,0.0,100.0
+2026-0028-IDN,Natural,Hydrological,Mass movement,Landslide (wet),IDN,Indonesia,South-eastern Asia,Asia,2026,1.0,78.0,699.0,0.0,
+2026-0576-LAO,Natural,Hydrological,Flood,Flood (General),LAO,Lao People's Democratic Republic,South-eastern Asia,Asia,2026,6.0,24.0,351538.0,0.0,
+2026-0650-PAN,Natural,Geophysical,Earthquake,Ground movement,PAN,Panama,Latin America and the Caribbean,North America,2026,10.0,2.0,35027.0,0.0,
+2026-0349-JPN,Natural,Meteorological,Storm,Tropical cyclone,JPN,Japan,Eastern Asia,Asia,2026,6.0,0.0,194.0,0.0,
+2025-1050-BOL,Natural,Hydrological,Flood,Riverine flood,BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,South America,2025,12.0,35.0,12244.0,36000.0,100.0
+2025-0997-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2025,11.0,0.0,10240.0,0.0,100.0
+2025-0700-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2025,8.0,0.0,349.0,0.0,100.0
+2025-0619-USA,Natural,Geophysical,Earthquake,Tsunami,USA,United States of America,Northern America,North America,2025,7.0,0.0,0.0,1000.0,100.0
+2025-0589-LAO,Natural,Hydrological,Flood,Flood (General),LAO,Lao People's Democratic Republic,South-eastern Asia,Asia,2025,7.0,13.0,172010.0,13060.0,100.0
+2025-0273-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2025,4.0,2.0,8830.0,0.0,100.0
+2025-0004-CHN,Natural,Geophysical,Earthquake,Ground movement,CHN,China,Eastern Asia,Asia,2025,1.0,126.0,46688.0,1250000.0,100.0
+2026-0234-NZL,Natural,Meteorological,Storm,Tropical cyclone,NZL,New Zealand,Australia and New Zealand,Oceania,2026,4.0,0.0,0.0,0.0,
+2025-0917-JAM,Natural,Meteorological,Storm,Tropical cyclone,JAM,Jamaica,Latin America and the Caribbean,North America,2025,10.0,62.0,1900340.0,12230000.0,100.0
+2025-0292-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,4.0,5.0,2.0,2550000.0,100.0
+2025-0245-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2025,4.0,165.0,82724.0,0.0,100.0
+2026-0717-ECU,Natural,Hydrological,Flood,Flood (General),ECU,Ecuador,Latin America and the Caribbean,South America,2026,10.0,3.0,3120.0,0.0,
+2025-0408-PAK,Natural,Meteorological,Storm,Storm (General),PAK,Pakistan,Southern Asia,Asia,2025,5.0,10.0,21.0,0.0,100.0
+2026-0210-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2026,3.0,2.0,223084.0,0.0,
+2026-0233-PNG,Natural,Meteorological,Storm,Tropical cyclone,PNG,Papua New Guinea,Melanesia,Oceania,2026,4.0,23.0,200007.0,0.0,
+2026-0261-HTI,Natural,Meteorological,Storm,Severe weather,HTI,Haiti,Latin America and the Caribbean,North America,2026,4.0,12.0,2500.0,0.0,
+2025-0917-DOM,Natural,Meteorological,Storm,Tropical cyclone,DOM,Dominican Republic,Latin America and the Caribbean,North America,2025,10.0,5.0,1274237.0,23360.0,100.0
+2025-0341-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,5.0,1.0,0.0,1900000.0,100.0
+2025-0316-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,4.0,6.0,0.0,1300000.0,100.0
+2025-0462-CZE,Natural,Meteorological,Extreme temperature,Heat wave,CZE,Czechia,Eastern Europe,Europe,2025,7.0,193.0,0.0,0.0,100.0
+2025-0462-ESP,Natural,Meteorological,Extreme temperature,Heat wave,ESP,Spain,Southern Europe,Europe,2025,4.0,2212.0,0.0,0.0,100.0
+2025-0462-LVA,Natural,Meteorological,Extreme temperature,Heat wave,LVA,Latvia,Northern Europe,Europe,2025,7.0,116.0,0.0,0.0,100.0
+2025-0462-MLT,Natural,Meteorological,Extreme temperature,Heat wave,MLT,Malta,Southern Europe,Europe,2025,6.0,31.0,0.0,0.0,100.0
+2025-0462-SVN,Natural,Meteorological,Extreme temperature,Heat wave,SVN,Slovenia,Southern Europe,Europe,2025,8.0,55.0,0.0,0.0,100.0
+2026-0401-ALB,Natural,Meteorological,Extreme temperature,Heat wave,ALB,Albania,Southern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-CZE,Natural,Meteorological,Extreme temperature,Heat wave,CZE,Czechia,Eastern Europe,Europe,2026,6.0,701.0,0.0,0.0,
+2026-0401-HRV,Natural,Meteorological,Extreme temperature,Heat wave,HRV,Croatia,Southern Europe,Europe,2026,6.0,523.0,0.0,0.0,
+2026-0401-NOR,Natural,Meteorological,Extreme temperature,Heat wave,NOR,Norway,Northern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2025-0462-DEU,Natural,Meteorological,Extreme temperature,Heat wave,DEU,Germany,Western Europe,Europe,2025,7.0,2249.0,0.0,0.0,100.0
+2025-0462-EST,Natural,Meteorological,Extreme temperature,Heat wave,EST,Estonia,Northern Europe,Europe,2025,6.0,27.0,0.0,0.0,100.0
+2025-0462-NLD,Natural,Meteorological,Extreme temperature,Heat wave,NLD,Netherlands (Kingdom of the),Western Europe,Europe,2025,7.0,368.0,0.0,0.0,100.0
+2026-0048-ZWE,Natural,Hydrological,Flood,Flood (General),ZWE,Zimbabwe,Sub-Saharan Africa,Africa,2026,1.0,134.0,41636.0,0.0,
+2026-0179-MWI,Natural,Hydrological,Flood,Flood (General),MWI,Malawi,Sub-Saharan Africa,Africa,2026,3.0,37.0,380233.0,0.0,
+2026-0401-AUT,Natural,Meteorological,Extreme temperature,Heat wave,AUT,Austria,Western Europe,Europe,2026,5.0,783.0,0.0,0.0,
+2026-0401-BIH,Natural,Meteorological,Extreme temperature,Heat wave,BIH,Bosnia and Herzegovina,Southern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-CHE,Natural,Meteorological,Extreme temperature,Heat wave,CHE,Switzerland,Western Europe,Europe,2026,5.0,934.0,0.0,0.0,
+2026-0401-EST,Natural,Meteorological,Extreme temperature,Heat wave,EST,Estonia,Northern Europe,Europe,2026,6.0,13.0,0.0,0.0,
+2026-0401-FIN,Natural,Meteorological,Extreme temperature,Heat wave,FIN,Finland,Northern Europe,Europe,2026,6.0,29.0,0.0,0.0,
+2026-0401-HUN,Natural,Meteorological,Extreme temperature,Heat wave,HUN,Hungary,Eastern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-SVN,Natural,Meteorological,Extreme temperature,Heat wave,SVN,Slovenia,Southern Europe,Europe,2026,5.0,0.0,0.0,0.0,
+2026-0401-MDA,Natural,Meteorological,Extreme temperature,Heat wave,MDA,Republic of Moldova,Eastern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2025-0462-FRA,Natural,Meteorological,Extreme temperature,Heat wave,FRA,France,Western Europe,Europe,2025,6.0,1146.0,0.0,0.0,100.0
+2025-0462-LTU,Natural,Meteorological,Extreme temperature,Heat wave,LTU,Lithuania,Northern Europe,Europe,2025,7.0,129.0,0.0,0.0,100.0
+2025-0462-POL,Natural,Meteorological,Extreme temperature,Heat wave,POL,Poland,Eastern Europe,Europe,2025,7.0,1084.0,0.0,0.0,100.0
+2025-0462-SWE,Natural,Meteorological,Extreme temperature,Heat wave,SWE,Sweden,Northern Europe,Europe,2025,7.0,93.0,0.0,0.0,100.0
+2025-0612-GRC,Natural,Meteorological,Extreme temperature,Heat wave,GRC,Greece,Southern Europe,Europe,2025,4.0,618.0,0.0,0.0,100.0
+2026-0110-RWA,Natural,Hydrological,Flood,Flash flood,RWA,Rwanda,Sub-Saharan Africa,Africa,2026,1.0,0.0,3360.0,0.0,
+2026-0149-AGO,Natural,Hydrological,Flood,Flood (General),AGO,Angola,Sub-Saharan Africa,Africa,2026,2.0,0.0,6493.0,0.0,
+2026-0401-IRL,Natural,Meteorological,Extreme temperature,Heat wave,IRL,Ireland,Northern Europe,Europe,2026,5.0,60.0,0.0,0.0,
+2026-0401-LVA,Natural,Meteorological,Extreme temperature,Heat wave,LVA,Latvia,Northern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-MLT,Natural,Meteorological,Extreme temperature,Heat wave,MLT,Malta,Southern Europe,Europe,2026,7.0,0.0,0.0,0.0,
+2026-0401-UKR,Natural,Meteorological,Extreme temperature,Heat wave,UKR,Ukraine,Eastern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-9361-HND,Natural,Climatological,Drought,Drought,HND,Honduras,Latin America and the Caribbean,North America,2026,5.0,0.0,1000000.0,0.0,
+2025-0462-HRV,Natural,Meteorological,Extreme temperature,Heat wave,HRV,Croatia,Southern Europe,Europe,2025,4.0,337.0,0.0,0.0,100.0
+2025-0462-LUX,Natural,Meteorological,Extreme temperature,Heat wave,LUX,Luxembourg,Western Europe,Europe,2025,7.0,4.0,0.0,0.0,100.0
+2025-0462-PRT,Natural,Meteorological,Extreme temperature,Heat wave,PRT,Portugal,Southern Europe,Europe,2025,4.0,324.0,0.0,0.0,100.0
+2025-0462-ROU,Natural,Meteorological,Extreme temperature,Heat wave,ROU,Romania,Eastern Europe,Europe,2025,4.0,1168.0,0.0,0.0,100.0
+2025-1080-TZA,Natural,Hydrological,Flood,Flood (General),TZA,United Republic of Tanzania,Sub-Saharan Africa,Africa,2025,12.0,0.0,5045.0,0.0,100.0
+2026-0401-BEL,Natural,Meteorological,Extreme temperature,Heat wave,BEL,Belgium,Western Europe,Europe,2026,6.0,693.0,0.0,0.0,
+2026-0401-BLR,Natural,Meteorological,Extreme temperature,Heat wave,BLR,Belarus,Eastern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-GBR,Natural,Meteorological,Extreme temperature,Heat wave,GBR,United Kingdom of Great Britain and Northern Ireland,Northern Europe,Europe,2026,5.0,4354.0,0.0,0.0,
+2026-0401-MNE,Natural,Meteorological,Extreme temperature,Heat wave,MNE,Montenegro,Southern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2025-0462-FIN,Natural,Meteorological,Extreme temperature,Heat wave,FIN,Finland,Northern Europe,Europe,2025,7.0,63.0,0.0,0.0,100.0
+2025-0462-HUN,Natural,Meteorological,Extreme temperature,Heat wave,HUN,Hungary,Eastern Europe,Europe,2025,7.0,393.0,0.0,0.0,100.0
+2026-0058-ARG,Natural,Hydrological,Mass movement,Landslide (wet),ARG,Argentina,Latin America and the Caribbean,South America,2026,1.0,0.0,10500.0,0.0,
+2026-0229-AGO,Natural,Hydrological,Flood,Flood (General),AGO,Angola,Sub-Saharan Africa,Africa,2026,4.0,54.0,51292.0,0.0,
+2026-0362-SYR,Natural,Hydrological,Flood,Flood (General),SYR,Syrian Arab Republic,Western Asia,Asia,2026,5.0,0.0,65000.0,0.0,
+2026-0401-DNK,Natural,Meteorological,Extreme temperature,Heat wave,DNK,Denmark,Northern Europe,Europe,2026,6.0,99.0,0.0,0.0,
+2026-0401-FRA,Natural,Meteorological,Extreme temperature,Heat wave,FRA,France,Western Europe,Europe,2026,6.0,7268.0,0.0,0.0,
+2026-0401-LUX,Natural,Meteorological,Extreme temperature,Heat wave,LUX,Luxembourg,Western Europe,Europe,2026,5.0,23.0,0.0,0.0,
+2025-0462-BEL,Natural,Meteorological,Extreme temperature,Heat wave,BEL,Belgium,Western Europe,Europe,2025,7.0,177.0,0.0,0.0,100.0
+2025-0462-BGR,Natural,Meteorological,Extreme temperature,Heat wave,BGR,Bulgaria,Eastern Europe,Europe,2025,7.0,498.0,0.0,0.0,100.0
+2025-0462-ITA,Natural,Meteorological,Extreme temperature,Heat wave,ITA,Italy,Southern Europe,Europe,2025,4.0,3947.0,0.0,0.0,100.0
+2025-0462-SVK,Natural,Meteorological,Extreme temperature,Heat wave,SVK,Slovakia,Eastern Europe,Europe,2025,7.0,94.0,0.0,0.0,100.0
+2026-0257-FSM,Natural,Meteorological,Storm,Tropical cyclone,FSM,Micronesia (Federated States of),Micronesia,Oceania,2026,4.0,9.0,34000.0,0.0,
+2026-0401-CYP,Natural,Meteorological,Extreme temperature,Heat wave,CYP,Cyprus,Western Asia,Asia,2026,6.0,42.0,0.0,0.0,
+2026-0401-NLD,Natural,Meteorological,Extreme temperature,Heat wave,NLD,Netherlands (Kingdom of the),Western Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-PRT,Natural,Meteorological,Extreme temperature,Heat wave,PRT,Portugal,Southern Europe,Europe,2026,5.0,0.0,0.0,0.0,
+2026-0401-SWE,Natural,Meteorological,Extreme temperature,Heat wave,SWE,Sweden,Northern Europe,Europe,2026,6.0,127.0,0.0,0.0,
+2025-0462-AUT,Natural,Meteorological,Extreme temperature,Heat wave,AUT,Austria,Western Europe,Europe,2025,4.0,192.0,0.0,0.0,100.0
+2025-0462-CYP,Natural,Meteorological,Extreme temperature,Heat wave,CYP,Cyprus,Western Asia,Asia,2025,6.0,50.0,0.0,0.0,100.0
+2025-0462-IRL,Natural,Meteorological,Extreme temperature,Heat wave,IRL,Ireland,Northern Europe,Europe,2025,7.0,8.0,0.0,0.0,100.0
+2026-0174-SYR,Natural,Meteorological,Storm,Severe weather,SYR,Syrian Arab Republic,Western Asia,Asia,2026,3.0,7.0,50000.0,0.0,
+2026-0401-AND,Natural,Meteorological,Extreme temperature,Heat wave,AND,Andorra,Southern Europe,Europe,2026,5.0,0.0,0.0,0.0,
+2026-0401-BGR,Natural,Meteorological,Extreme temperature,Heat wave,BGR,Bulgaria,Eastern Europe,Europe,2026,6.0,618.0,0.0,0.0,
+2026-0401-DEU,Natural,Meteorological,Extreme temperature,Heat wave,DEU,Germany,Western Europe,Europe,2026,5.0,6340.0,0.0,0.0,
+2026-0401-LTU,Natural,Meteorological,Extreme temperature,Heat wave,LTU,Lithuania,Northern Europe,Europe,2026,6.0,102.0,0.0,0.0,
+2026-0401-MKD,Natural,Meteorological,Extreme temperature,Heat wave,MKD,North Macedonia,Southern Europe,Europe,2026,7.0,0.0,0.0,0.0,
+2026-0401-ROU,Natural,Meteorological,Extreme temperature,Heat wave,ROU,Romania,Eastern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-SRB,Natural,Meteorological,Extreme temperature,Heat wave,SRB,Serbia,Southern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2025-0462-CHE,Natural,Meteorological,Extreme temperature,Heat wave,CHE,Switzerland,Western Europe,Europe,2025,8.0,174.0,0.0,0.0,100.0
+2025-0462-DNK,Natural,Meteorological,Extreme temperature,Heat wave,DNK,Denmark,Northern Europe,Europe,2025,7.0,28.0,0.0,0.0,100.0
+2025-0462-GBR,Natural,Meteorological,Extreme temperature,Heat wave,GBR,United Kingdom of Great Britain and Northern Ireland,Northern Europe,Europe,2025,4.0,625.0,0.0,0.0,100.0
+2025-0462-NOR,Natural,Meteorological,Extreme temperature,Heat wave,NOR,Norway,Northern Europe,Europe,2025,7.0,20.0,0.0,0.0,100.0
+2026-0150-PER,Natural,Meteorological,Storm,Severe weather,PER,Peru,Latin America and the Caribbean,South America,2026,1.0,92.0,40000.0,0.0,
+2026-0254-LBR,Natural,Climatological,Wildfire,Wildfire (General),LBR,Liberia,Sub-Saharan Africa,Africa,2026,3.0,0.0,1634.0,0.0,
+2026-0401-ESP,Natural,Meteorological,Extreme temperature,Heat wave,ESP,Spain,Southern Europe,Europe,2026,6.0,6824.0,0.0,0.0,
+2026-0401-GRC,Natural,Meteorological,Extreme temperature,Heat wave,GRC,Greece,Southern Europe,Europe,2026,7.0,733.0,0.0,0.0,
+2026-0401-ITA,Natural,Meteorological,Extreme temperature,Heat wave,ITA,Italy,Southern Europe,Europe,2026,5.0,2700.0,0.0,0.0,
+2026-0401-POL,Natural,Meteorological,Extreme temperature,Heat wave,POL,Poland,Eastern Europe,Europe,2026,6.0,0.0,0.0,0.0,
+2026-0401-SVK,Natural,Meteorological,Extreme temperature,Heat wave,SVK,Slovakia,Eastern Europe,Europe,2026,6.0,297.0,0.0,0.0,
+2025-0521-URY,Natural,Meteorological,Storm,Blizzard/Winter storm,URY,Uruguay,Latin America and the Caribbean,South America,2025,6.0,7.0,3000.0,0.0,100.0
+2025-0779-JPN,Natural,Meteorological,Storm,Severe weather,JPN,Japan,Eastern Asia,Asia,2025,9.0,1.0,5677.0,0.0,100.0
+2026-0733-MEX,Natural,Meteorological,Storm,Tropical cyclone,MEX,Mexico,Latin America and the Caribbean,North America,2026,10.0,2.0,450.0,0.0,
+2026-0019-PHL,Natural,Geophysical,Volcanic activity,Ash fall,PHL,Philippines,South-eastern Asia,Asia,2026,1.0,0.0,4000.0,0.0,
+2026-0518-PHL,Natural,Hydrological,Flood,Flood (General),PHL,Philippines,South-eastern Asia,Asia,2026,8.0,49.0,9600018.0,0.0,
+2025-9544-SYR,Natural,Climatological,Drought,Drought,SYR,Syrian Arab Republic,Western Asia,Asia,2025,6.0,0.0,16200000.0,50000.0,100.0
+2026-0750-ECU,Natural,Meteorological,Storm,Severe weather,ECU,Ecuador,Latin America and the Caribbean,South America,2026,11.0,12.0,57625.0,0.0,
+2026-0768-PER,Natural,Geophysical,Earthquake,Ground movement,PER,Peru,Latin America and the Caribbean,South America,2026,11.0,1.0,1500.0,0.0,
+2026-9763-TON,Natural,Climatological,Drought,Drought,TON,Tonga,Polynesia,Oceania,2026,11.0,0.0,0.0,0.0,
+2026-0745-SYR,Natural,Hydrological,Flood,Flood (General),SYR,Syrian Arab Republic,Western Asia,Asia,2026,11.0,1.0,0.0,0.0,
+2026-0745-IRQ,Natural,Hydrological,Flood,Flood (General),IRQ,Iraq,Western Asia,Asia,2026,11.0,2.0,6276.0,0.0,
+2026-0745-IRN,Natural,Hydrological,Flood,Flood (General),IRN,Iran (Islamic Republic of),Southern Asia,Asia,2026,11.0,4.0,0.0,0.0,
+2026-0776-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2026,11.0,27.0,29000.0,0.0,
+2026-9763-FJI,Natural,Climatological,Drought,Drought,FJI,Fiji,Melanesia,Oceania,2026,11.0,0.0,0.0,0.0,
+2026-9763-VUT,Natural,Climatological,Drought,Drought,VUT,Vanuatu,Melanesia,Oceania,2026,11.0,0.0,0.0,0.0,
+2026-0782-PER,Natural,Hydrological,Flood,Flood (General),PER,Peru,Latin America and the Caribbean,South America,2026,11.0,0.0,6000.0,0.0,
+2025-0087-CHN,Natural,Hydrological,Mass movement,Landslide (wet),CHN,China,Eastern Asia,Asia,2025,2.0,29.0,0.0,0.0,100.0
+2026-0234-FJI,Natural,Meteorological,Storm,Tropical cyclone,FJI,Fiji,Melanesia,Oceania,2026,4.0,1.0,75000.0,0.0,
+2026-0774-USA,Natural,Hydrological,Flood,Coastal flood,USA,United States of America,Northern America,North America,2026,11.0,0.0,480.0,0.0,
+2026-0715-BRA,Natural,Hydrological,Flood,Flood (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,10.0,5.0,11820.0,0.0,
+2026-0767-BRA,Natural,Meteorological,Storm,Storm (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,11.0,13.0,36101.0,0.0,
+2026-0776-MYS,Natural,Hydrological,Flood,Flood (General),MYS,Malaysia,South-eastern Asia,Asia,2026,11.0,0.0,2800.0,0.0,
+2026-0457-CHL,Natural,Meteorological,Storm,Storm (General),CHL,Chile,Latin America and the Caribbean,South America,2026,7.0,20.0,8400.0,0.0,
+2026-0764-USA,Natural,Hydrological,Flood,Flood (General),USA,United States of America,Northern America,North America,2026,11.0,0.0,0.0,0.0,
+2025-0750-AFG,Natural,Geophysical,Earthquake,Ground movement,AFG,Afghanistan,Southern Asia,Asia,2025,8.0,2200.0,1304600.0,180000.0,100.0
+2025-0791-MYS,Natural,Hydrological,Flood,Flash flood,MYS,Malaysia,South-eastern Asia,Asia,2025,9.0,13.0,3134.0,0.0,100.0
+2026-0790-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2026,12.0,3.0,120.0,0.0,
+2026-9726-BOL,Natural,Climatological,Drought,Drought,BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,South America,2026,6.0,0.0,391085.0,0.0,
+2026-0153-KEN,Natural,Hydrological,Flood,Flood (General),KEN,Kenya,Sub-Saharan Africa,Africa,2026,3.0,173.0,516897.0,0.0,
+2025-0793-CHN,Natural,Meteorological,Storm,Tropical cyclone,CHN,China,Eastern Asia,Asia,2025,9.0,0.0,0.0,0.0,100.0
+2025-0932-AFG,Natural,Geophysical,Earthquake,Ground movement,AFG,Afghanistan,Southern Asia,Asia,2025,11.0,26.0,111172.0,10000.0,100.0
+2026-0221-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2026,4.0,1.0,2293.0,0.0,
+2026-0619-MMR,Natural,Hydrological,Mass movement,Landslide (wet),MMR,Myanmar,South-eastern Asia,Asia,2026,9.0,17.0,0.0,0.0,
+2026-0202-AFG,Natural,Hydrological,Flood,Flash flood,AFG,Afghanistan,Southern Asia,Asia,2026,3.0,174.0,77692.0,0.0,
+2026-0197-TZA,Natural,Hydrological,Mass movement,Landslide (wet),TZA,United Republic of Tanzania,Sub-Saharan Africa,Africa,2026,3.0,20.0,2920.0,0.0,
+2026-0688-ARG,Natural,Hydrological,Flood,Flood (General),ARG,Argentina,Latin America and the Caribbean,South America,2026,10.0,2.0,16303.0,0.0,
+2026-0082-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2026,2.0,68.0,420169.0,0.0,
+2025-9139-URY,Natural,Climatological,Drought,Drought,URY,Uruguay,Latin America and the Caribbean,South America,2025,12.0,0.0,15000.0,0.0,100.0
+2025-0712-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2025,8.0,0.0,6000.0,0.0,100.0
+2025-0165-AUS,Natural,Meteorological,Storm,Tropical cyclone,AUS,Australia,Australia and New Zealand,Oceania,2025,2.0,1.0,13.0,3500000.0,100.0
+2026-0078-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2026,1.0,14.0,200007.0,0.0,
+2026-0800-ECU,Natural,Hydrological,Flood,Flood (General),ECU,Ecuador,Latin America and the Caribbean,South America,2026,12.0,14.0,52800.0,0.0,
+2026-0065-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2026,1.0,0.0,1202.0,0.0,
+2026-0047-GBR,Natural,Meteorological,Storm,Storm (General),GBR,United Kingdom of Great Britain and Northern Ireland,Northern Europe,Europe,2026,1.0,1.0,180.0,0.0,
+2026-0007-IDN,Natural,Hydrological,Flood,Flash flood,IDN,Indonesia,South-eastern Asia,Asia,2026,1.0,16.0,704.0,0.0,
+2026-0014-BIH,Natural,Meteorological,Storm,Severe weather,BIH,Bosnia and Herzegovina,Southern Europe,Europe,2026,1.0,1.0,0.0,0.0,
+2026-0067-COD,Natural,Hydrological,Mass movement,Landslide (wet),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2026,1.0,200.0,20.0,0.0,
+2026-0036-AFG,Natural,Meteorological,Storm,Severe weather,AFG,Afghanistan,Southern Asia,Asia,2026,1.0,61.0,2390.0,0.0,
+2026-0075-IDN,Natural,Hydrological,Flood,Flash flood,IDN,Indonesia,South-eastern Asia,Asia,2026,1.0,0.0,20600.0,0.0,
+2026-0082-MOZ,Natural,Meteorological,Storm,Tropical cyclone,MOZ,Mozambique,Sub-Saharan Africa,Africa,2026,2.0,4.0,6170.0,0.0,
+2026-0098-PRT,Natural,Meteorological,Storm,Storm (General),PRT,Portugal,Southern Europe,Europe,2026,2.0,2.0,0.0,0.0,
+2026-0151-CAF,Natural,Climatological,Wildfire,Wildfire (General),CAF,Central African Republic,Sub-Saharan Africa,Africa,2026,2.0,0.0,1352.0,0.0,
+2026-0088-SYR,Natural,Hydrological,Flood,Flood (General),SYR,Syrian Arab Republic,Western Asia,Asia,2026,2.0,3.0,5305.0,0.0,
+2026-0094-CMR,Natural,Climatological,Wildfire,Wildfire (General),CMR,Cameroon,Sub-Saharan Africa,Africa,2026,2.0,1.0,23199.0,0.0,
+2026-0161-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2026,3.0,10.0,40.0,0.0,
+2026-0206-HRV,Natural,Meteorological,Storm,Storm (General),HRV,Croatia,Southern Europe,Europe,2026,3.0,0.0,152.0,0.0,
+2026-0146-ECU,Natural,Meteorological,Storm,Severe weather,ECU,Ecuador,Latin America and the Caribbean,South America,2026,1.0,14.0,68286.0,0.0,
+2026-0162-AUS,Natural,Hydrological,Flood,Flood (General),AUS,Australia,Australia and New Zealand,Oceania,2026,3.0,2.0,197.0,0.0,
+2026-0165-GAB,Natural,Meteorological,Storm,Severe weather,GAB,Gabon,Sub-Saharan Africa,Africa,2026,3.0,0.0,6155.0,0.0,
+2026-0209-IRQ,Natural,Hydrological,Flood,Flood (General),IRQ,Iraq,Western Asia,Asia,2026,3.0,4.0,31320.0,0.0,
+2026-0214-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2026,3.0,4.0,26300.0,0.0,
+2026-0156-IDN,Natural,Meteorological,Storm,Severe weather,IDN,Indonesia,South-eastern Asia,Asia,2026,3.0,11.0,619.0,0.0,
+2026-0158-ETH,Natural,Hydrological,Flood,Flood (General),ETH,Ethiopia,Sub-Saharan Africa,Africa,2026,3.0,131.0,14263.0,0.0,
+2026-0205-PAK,Natural,Meteorological,Storm,Severe weather,PAK,Pakistan,Southern Asia,Asia,2026,3.0,83.0,2315.0,0.0,
+2026-0236-AZE,Natural,Hydrological,Flood,Flood (General),AZE,Azerbaijan,Western Asia,Asia,2026,4.0,1.0,167.0,0.0,
+2026-0009-FRA,Natural,Meteorological,Storm,Blizzard/Winter storm,FRA,France,Western Europe,Europe,2026,1.0,6.0,305.0,0.0,
+2026-0178-PAK,Natural,Meteorological,Storm,Severe weather,PAK,Pakistan,Southern Asia,Asia,2026,3.0,19.0,50.0,0.0,
+2026-0204-LBR,Natural,Meteorological,Storm,Severe weather,LBR,Liberia,Sub-Saharan Africa,Africa,2026,3.0,0.0,3704.0,0.0,
+2026-0009-BIH,Natural,Meteorological,Storm,Blizzard/Winter storm,BIH,Bosnia and Herzegovina,Southern Europe,Europe,2026,1.0,1.0,0.0,0.0,
+2026-0009-NLD,Natural,Meteorological,Storm,Blizzard/Winter storm,NLD,Netherlands (Kingdom of the),Western Europe,Europe,2026,1.0,0.0,0.0,0.0,
+2026-0063-COD,Natural,Hydrological,Mass movement,Landslide (wet),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2026,1.0,13.0,54.0,0.0,
+2026-0228-AFG,Natural,Geophysical,Earthquake,Ground movement,AFG,Afghanistan,Southern Asia,Asia,2026,4.0,12.0,194.0,0.0,
+2026-0230-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2026,4.0,6.0,65013.0,0.0,
+2026-0239-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2026,4.0,0.0,1134.0,0.0,
+2026-0233-SLB,Natural,Meteorological,Storm,Tropical cyclone,SLB,Solomon Islands,Melanesia,Oceania,2026,4.0,8.0,340641.0,0.0,
+2026-0269-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2026,4.0,2.0,21800.0,0.0,
+2026-0273-NZL,Natural,Meteorological,Storm,Severe weather,NZL,New Zealand,Australia and New Zealand,Oceania,2026,4.0,1.0,0.0,0.0,
+2026-0281-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2026,4.0,0.0,303.0,0.0,
+2025-0022-ARG,Natural,Climatological,Wildfire,Wildfire (General),ARG,Argentina,Latin America and the Caribbean,South America,2025,1.0,1.0,1500.0,0.0,100.0
+2025-0041-TWN,Natural,Geophysical,Earthquake,Ground movement,TWN,Taiwan (Province of China),Eastern Asia,Asia,2025,1.0,0.0,27.0,1300000.0,100.0
+2025-0053-BRA,Natural,Hydrological,Flood,Flash flood,BRA,Brazil,Latin America and the Caribbean,South America,2025,1.0,0.0,400.0,0.0,100.0
+2025-0158-MOZ,Natural,Meteorological,Storm,Tropical cyclone,MOZ,Mozambique,Sub-Saharan Africa,Africa,2025,3.0,16.0,1020926.0,0.0,100.0
+2025-0244-SLE,Natural,Climatological,Wildfire,Wildfire (General),SLE,Sierra Leone,Sub-Saharan Africa,Africa,2025,1.0,0.0,4180.0,0.0,100.0
+2025-0133-COL,Natural,Meteorological,Storm,Severe weather,COL,Colombia,Latin America and the Caribbean,South America,2025,2.0,2.0,20000.0,0.0,100.0
+2025-0135-JPN,Natural,Climatological,Wildfire,Forest fire,JPN,Japan,Eastern Asia,Asia,2025,2.0,1.0,252.0,70000.0,100.0
+2025-0144-REU,Natural,Meteorological,Storm,Tropical cyclone,REU,Réunion,Sub-Saharan Africa,Africa,2025,2.0,5.0,606.0,900000.0,100.0
+2025-0152-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2025,2.0,4.0,50254.0,10000.0,100.0
+2025-0154-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,3.0,6.0,32.0,2350000.0,100.0
+2025-0158-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2025,3.0,1.0,15001.0,0.0,100.0
+2025-0188-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,3.0,0.0,2000.0,0.0,100.0
+2025-0217-IND,Natural,Meteorological,Storm,Severe weather,IND,India,Southern Asia,Asia,2025,3.0,2.0,3067.0,2900.0,100.0
+2025-0218-TZA,Natural,Meteorological,Storm,Severe weather,TZA,United Republic of Tanzania,Sub-Saharan Africa,Africa,2025,3.0,0.0,7851.0,0.0,100.0
+2025-0223-MMR,Natural,Geophysical,Earthquake,Ground movement,MMR,Myanmar,South-eastern Asia,Asia,2025,3.0,3820.0,1355104.0,11000000.0,100.0
+2025-0231-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,3.0,6.0,5.0,1900000.0,100.0
+2025-0306-SOM,Natural,Hydrological,Flood,Flash flood,SOM,Somalia,Sub-Saharan Africa,Africa,2025,4.0,4.0,45000.0,0.0,100.0
+2025-0328-IRQ,Natural,Meteorological,Storm,Sand/Dust storm,IRQ,Iraq,Western Asia,Asia,2025,5.0,0.0,550.0,0.0,100.0
+2025-0339-IND,Natural,Meteorological,Storm,Severe weather,IND,India,Southern Asia,Asia,2025,5.0,14.0,51.0,0.0,100.0
+2025-0342-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,5.0,1.0,0.0,1100000.0,100.0
+2025-0357-BGD,Natural,Meteorological,Storm,Severe weather,BGD,Bangladesh,Southern Asia,Asia,2025,5.0,13.0,4.0,0.0,100.0
+2025-0360-THA,Natural,Hydrological,Flood,Flood (General),THA,Thailand,South-eastern Asia,Asia,2025,5.0,1.0,1244.0,0.0,100.0
+2025-0393-NPL,Natural,Meteorological,Storm,Severe weather,NPL,Nepal,Southern Asia,Asia,2025,5.0,4.0,675.0,0.0,100.0
+2025-0395-THA,Natural,Hydrological,Flood,Flood (General),THA,Thailand,South-eastern Asia,Asia,2025,5.0,0.0,600.0,0.0,100.0
+2025-0405-CHE,Natural,Climatological,Glacial lake outburst flood,Glacial lake outburst flood,CHE,Switzerland,Western Europe,Europe,2025,5.0,1.0,0.0,500000.0,100.0
+2025-0440-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,6.0,9.0,17500.0,0.0,100.0
+2025-0464-SYR,Natural,Climatological,Wildfire,Forest fire,SYR,Syrian Arab Republic,Western Asia,Asia,2025,7.0,0.0,55000.0,0.0,100.0
+2025-0467-USA,Natural,Hydrological,Flood,Flash flood,USA,United States of America,Northern America,North America,2025,7.0,138.0,850.0,1100000.0,100.0
+2025-0469-IND,Natural,Hydrological,Flood,Flash flood,IND,India,Southern Asia,Asia,2025,6.0,140.0,80074.0,0.0,100.0
+2025-0472-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,6.0,9.0,0.0,2500000.0,100.0
+2025-0482-VNM,Natural,Hydrological,Flood,Flood (General),VNM,Viet Nam,South-eastern Asia,Asia,2025,6.0,3.0,690.0,0.0,100.0
+2025-0487-CHN,Natural,Hydrological,Mass movement,Landslide (wet),CHN,China,Eastern Asia,Asia,2025,6.0,10.0,3.0,0.0,100.0
+2025-1045-BRA,Natural,Meteorological,Storm,Storm (General),BRA,Brazil,Latin America and the Caribbean,South America,2025,12.0,0.0,180.0,0.0,100.0
+2025-0498-USA,Natural,Hydrological,Flood,Flash flood,USA,United States of America,Northern America,North America,2025,7.0,7.0,603.0,80000.0,100.0
+2025-0505-MMR,Natural,Hydrological,Flood,Flood (General),MMR,Myanmar,South-eastern Asia,Asia,2025,6.0,0.0,35000.0,0.0,100.0
+2025-0521-ARG,Natural,Meteorological,Storm,Blizzard/Winter storm,ARG,Argentina,Latin America and the Caribbean,South America,2025,6.0,9.0,0.0,0.0,100.0
+2025-0565-GNB,Natural,Meteorological,Storm,Storm (General),GNB,Guinea-Bissau,Sub-Saharan Africa,Africa,2025,6.0,0.0,3032.0,0.0,100.0
+2025-0593-THA,Natural,Meteorological,Storm,Tropical cyclone,THA,Thailand,South-eastern Asia,Asia,2025,7.0,6.0,230000.0,0.0,100.0
+2025-0619-JPN,Natural,Geophysical,Earthquake,Tsunami,JPN,Japan,Eastern Asia,Asia,2025,7.0,1.0,11.0,0.0,100.0
+2025-0621-GTM,Natural,Geophysical,Earthquake,Ground movement,GTM,Guatemala,Latin America and the Caribbean,North America,2025,7.0,9.0,14550.0,0.0,100.0
+2025-0626-NGA,Natural,Hydrological,Flood,Flash flood,NGA,Nigeria,Sub-Saharan Africa,Africa,2025,7.0,36.0,5580.0,0.0,100.0
+2025-0642-TWN,Natural,Hydrological,Flood,Flood (General),TWN,Taiwan (Province of China),Eastern Asia,Asia,2025,7.0,7.0,5977.0,0.0,100.0
+2025-0663-JPN,Natural,Hydrological,Flood,Flood (General),JPN,Japan,Eastern Asia,Asia,2025,8.0,5.0,2108.0,100000.0,100.0
+2025-0710-CHN,Natural,Meteorological,Storm,Tropical cyclone,CHN,China,Eastern Asia,Asia,2025,8.0,0.0,100000.0,0.0,100.0
+2025-0710-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,2.0,0.0,50678.0,0.0,100.0
+2025-0734-PRI,Natural,Meteorological,Storm,Tropical cyclone,PRI,Puerto Rico,Latin America and the Caribbean,North America,2025,8.0,0.0,0.0,0.0,100.0
+2025-0756-SDN,Natural,Hydrological,Mass movement,Landslide (wet),SDN,Sudan,Northern Africa,Africa,2025,8.0,400.0,0.0,0.0,100.0
+2025-0792-GMB,Natural,Hydrological,Flood,Flash flood,GMB,Gambia,Sub-Saharan Africa,Africa,2025,8.0,1.0,10610.0,0.0,100.0
+2025-0793-TWN,Natural,Meteorological,Storm,Tropical cyclone,TWN,Taiwan (Province of China),Eastern Asia,Asia,2025,9.0,36.0,54.0,0.0,100.0
+2025-0812-ESP,Natural,Meteorological,Storm,Storm (General),ESP,Spain,Southern Europe,Europe,2025,9.0,0.0,0.0,0.0,100.0
+2025-0813-LAO,Natural,Meteorological,Storm,Tropical cyclone,LAO,Lao People's Democratic Republic,South-eastern Asia,Asia,2025,8.0,2.0,10124.0,0.0,100.0
+2025-0813-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,9.0,55.0,4580041.0,57000.0,100.0
+2025-0832-NER,Natural,Hydrological,Flood,Flood (General),NER,Niger,Sub-Saharan Africa,Africa,2025,9.0,110.0,268215.0,0.0,100.0
+2025-0843-SLE,Natural,Hydrological,Flood,Flash flood,SLE,Sierra Leone,Sub-Saharan Africa,Africa,2025,8.0,0.0,11080.0,0.0,100.0
+2025-0852-BGR,Natural,Hydrological,Flood,Flood (General),BGR,Bulgaria,Eastern Europe,Europe,2025,10.0,4.0,100.0,0.0,100.0
+2025-0854-BHS,Natural,Meteorological,Storm,Tropical cyclone,BHS,Bahamas,Latin America and the Caribbean,North America,2025,9.0,0.0,600.0,0.0,100.0
+2025-0874-ESP,Natural,Meteorological,Storm,Severe weather,ESP,Spain,Southern Europe,Europe,2025,10.0,0.0,1018.0,100000.0,100.0
+2025-0877-THA,Natural,Hydrological,Flood,Flood (General),THA,Thailand,South-eastern Asia,Asia,2025,10.0,22.0,369724.0,0.0,100.0
+2025-0879-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,10.0,13.0,65000.0,1900.0,100.0
+2025-0882-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2025,10.0,0.0,250.0,0.0,100.0
+2025-0917-HTI,Natural,Meteorological,Storm,Tropical cyclone,HTI,Haiti,Latin America and the Caribbean,North America,2025,10.0,56.0,2300021.0,0.0,100.0
+2025-0919-THA,Natural,Meteorological,Storm,Severe weather,THA,Thailand,South-eastern Asia,Asia,2025,10.0,13.0,390000.0,0.0,100.0
+2025-0954-PHL,Natural,Meteorological,Storm,Storm (General),PHL,Philippines,South-eastern Asia,Asia,2025,11.0,34.0,7660051.0,0.0,100.0
+2025-0978-BGD,Natural,Geophysical,Earthquake,Ground movement,BGD,Bangladesh,Southern Asia,Asia,2025,11.0,10.0,507.0,0.0,100.0
+2025-0982-COG,Natural,Meteorological,Storm,Severe weather,COG,Congo,Sub-Saharan Africa,Africa,2025,11.0,0.0,61555.0,0.0,100.0
+2025-0987-GRC,Natural,Meteorological,Storm,Storm (General),GRC,Greece,Southern Europe,Europe,2025,11.0,0.0,0.0,0.0,100.0
+2025-1010-PER,Natural,Hydrological,Mass movement,Landslide (wet),PER,Peru,Latin America and the Caribbean,South America,2025,12.0,41.0,25.0,0.0,100.0
+2025-1019-AUS,Natural,Climatological,Wildfire,Wildfire (General),AUS,Australia,Australia and New Zealand,Oceania,2025,12.0,1.0,159.0,0.0,100.0
+2025-1048-MAR,Natural,Hydrological,Flood,Flash flood,MAR,Morocco,Northern Africa,Africa,2025,12.0,52.0,2838.0,0.0,100.0
+2025-1049-LBN,Natural,Meteorological,Storm,Severe weather,LBN,Lebanon,Western Asia,Asia,2025,12.0,0.0,0.0,0.0,100.0
+2025-1062-PRY,Natural,Meteorological,Storm,Severe weather,PRY,Paraguay,Latin America and the Caribbean,South America,2025,12.0,0.0,0.0,0.0,100.0
+2025-9185-BRA,Natural,Climatological,Drought,Drought,BRA,Brazil,Latin America and the Caribbean,South America,2025,1.0,0.0,0.0,4800000.0,100.0
+2025-9844-NPL,Natural,Climatological,Drought,Drought,NPL,Nepal,Southern Asia,Asia,2025,9.0,0.0,1200000.0,0.0,100.0
+2026-0286-KEN,Natural,Meteorological,Storm,Severe weather,KEN,Kenya,Sub-Saharan Africa,Africa,2026,4.0,18.0,515.0,0.0,
+2025-0620-VNM,Natural,Hydrological,Flood,Flood (General),VNM,Viet Nam,South-eastern Asia,Asia,2025,7.0,14.0,110.0,0.0,100.0
+2025-0651-IND,Natural,Hydrological,Mass movement,Mudslide,IND,India,Southern Asia,Asia,2025,8.0,105.0,0.0,0.0,100.0
+2025-0608-CYP,Natural,Climatological,Wildfire,Wildfire (General),CYP,Cyprus,Western Asia,Asia,2025,7.0,2.0,599.0,0.0,100.0
+2025-0653-MMR,Natural,Hydrological,Flood,Flash flood,MMR,Myanmar,South-eastern Asia,Asia,2025,8.0,6.0,580.0,0.0,100.0
+2025-0668-NGA,Natural,Hydrological,Flood,Flood (General),NGA,Nigeria,Sub-Saharan Africa,Africa,2025,8.0,16.0,800.0,0.0,100.0
+2025-0670-CHN,Natural,Hydrological,Flood,Flash flood,CHN,China,Eastern Asia,Asia,2025,8.0,48.0,181.0,0.0,100.0
+2025-0593-MMR,Natural,Meteorological,Storm,Tropical cyclone,MMR,Myanmar,South-eastern Asia,Asia,2025,7.0,20.0,131000.0,0.0,100.0
+2025-0710-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,8.0,8.0,1500012.0,244000.0,100.0
+2025-0593-MAC,Natural,Meteorological,Storm,Tropical cyclone,MAC,"China, Macao Special Administrative Region",Eastern Asia,Asia,2025,7.0,0.0,5.0,0.0,100.0
+2025-0719-UGA,Natural,Hydrological,Flood,Flood (General),UGA,Uganda,Sub-Saharan Africa,Africa,2025,8.0,5.0,15050.0,0.0,100.0
+2025-0593-CHN,Natural,Meteorological,Storm,Tropical cyclone,CHN,China,Eastern Asia,Asia,2025,7.0,12.0,57.0,0.0,100.0
+2025-0725-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2025,8.0,13.0,2012.0,0.0,100.0
+2025-0587-MEX,Natural,Hydrological,Flood,Flood (General),MEX,Mexico,Latin America and the Caribbean,North America,2025,7.0,1.0,444.0,0.0,100.0
+2025-0736-IND,Natural,Hydrological,Mass movement,Landslide (wet),IND,India,Southern Asia,Asia,2025,8.0,41.0,3500.0,0.0,100.0
+2025-0562-USA,Natural,Hydrological,Flood,Flash flood,USA,United States of America,Northern America,North America,2025,7.0,2.0,0.0,0.0,100.0
+2025-0520-USA,Natural,Meteorological,Storm,Tropical cyclone,USA,United States of America,Northern America,North America,2025,7.0,6.0,0.0,400000.0,100.0
+2025-0517-AFG,Natural,Hydrological,Flood,Flood (General),AFG,Afghanistan,Southern Asia,Asia,2025,6.0,4.0,2004.0,0.0,100.0
+2025-0506-CHN,Natural,Climatological,Glacial lake outburst flood,Glacial lake outburst flood,CHN,China,Eastern Asia,Asia,2025,7.0,20.0,0.0,0.0,100.0
+2025-0480-PHL,Natural,Hydrological,Flood,Flood (General),PHL,Philippines,South-eastern Asia,Asia,2025,6.0,0.0,192.0,0.0,100.0
+2025-0479-COL,Natural,Geophysical,Earthquake,Ground movement,COL,Colombia,Latin America and the Caribbean,South America,2025,6.0,0.0,1651.0,0.0,100.0
+2025-0798-THA,Natural,Hydrological,Flood,Flood (General),THA,Thailand,South-eastern Asia,Asia,2025,9.0,4.0,250000.0,0.0,100.0
+2025-0471-HND,Natural,Meteorological,Storm,Tropical cyclone,HND,Honduras,Latin America and the Caribbean,North America,2025,6.0,1.0,25000.0,0.0,100.0
+2025-0813-THA,Natural,Meteorological,Storm,Tropical cyclone,THA,Thailand,South-eastern Asia,Asia,2025,9.0,8.0,293626.0,0.0,100.0
+2025-0813-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,9.0,57.0,588413.0,950000.0,100.0
+2025-0452-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2025,6.0,2.0,3973.0,0.0,100.0
+2025-0820-HTI,Natural,Hydrological,Flood,Flash flood,HTI,Haiti,Latin America and the Caribbean,North America,2025,9.0,1.0,4116.0,0.0,100.0
+2025-0440-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,6.0,3.0,17517.0,0.0,100.0
+2025-0437-COD,Natural,Hydrological,Flood,Flash flood,COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2025,6.0,30.0,80579.0,0.0,100.0
+2025-0848-UKR,Natural,Hydrological,Flood,Flood (General),UKR,Ukraine,Eastern Europe,Europe,2025,9.0,9.0,2010.0,0.0,100.0
+2025-0398-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2025,5.0,0.0,181.0,0.0,100.0
+2025-0392-PAK,Natural,Meteorological,Storm,Severe weather,PAK,Pakistan,Southern Asia,Asia,2025,5.0,20.0,150.0,0.0,100.0
+2025-0864-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,10.0,3.0,1509.0,0.0,100.0
+2025-0383-AUS,Natural,Meteorological,Storm,Severe weather,AUS,Australia,Australia and New Zealand,Oceania,2025,5.0,5.0,50000.0,270000.0,100.0
+2025-0377-USA,Natural,Meteorological,Storm,Tornado,USA,United States of America,Northern America,North America,2025,5.0,28.0,15108.0,5200000.0,100.0
+2025-0869-VEN,Natural,Hydrological,Mass movement,Landslide (wet),VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean,South America,2025,10.0,14.0,0.0,0.0,100.0
+2025-0370-DZA,Natural,Hydrological,Flood,Flood (General),DZA,Algeria,Northern Africa,Africa,2025,5.0,5.0,1350.0,0.0,100.0
+2025-0889-JPN,Natural,Meteorological,Storm,Tropical cyclone,JPN,Japan,Eastern Asia,Asia,2025,10.0,1.0,610.0,0.0,100.0
+2025-0319-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2025,4.0,2.0,179.0,0.0,100.0
+2025-0314-PHL,Natural,Geophysical,Volcanic activity,Ash fall,PHL,Philippines,South-eastern Asia,Asia,2025,4.0,0.0,110000.0,0.0,100.0
+2025-0297-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,4.0,3.0,12000.0,0.0,100.0
+2025-0281-TUR,Natural,Meteorological,Extreme temperature,Severe winter conditions,TUR,Turkiye,Western Asia,Asia,2025,4.0,0.0,0.0,2000000.0,100.0
+2025-0917-BHS,Natural,Meteorological,Storm,Tropical cyclone,BHS,Bahamas,Latin America and the Caribbean,North America,2025,10.0,0.0,2000.0,0.0,100.0
+2025-0917-BMU,Natural,Meteorological,Storm,Tropical cyclone,BMU,Bermuda,Northern America,North America,2025,10.0,0.0,0.0,0.0,100.0
+2025-0265-BRA,Natural,Hydrological,Flood,Flood (General),BRA,Brazil,Latin America and the Caribbean,South America,2025,4.0,0.0,380.0,0.0,100.0
+2026-0297-BRA,Natural,Hydrological,Flood,Flood (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,4.0,2.0,0.0,0.0,
+2025-0917-CUB,Natural,Meteorological,Storm,Tropical cyclone,CUB,Cuba,Latin America and the Caribbean,North America,2025,10.0,1.0,2200017.0,0.0,100.0
+2025-0917-PAN,Natural,Meteorological,Storm,Tropical cyclone,PAN,Panama,Latin America and the Caribbean,North America,2025,10.0,3.0,800.0,0.0,100.0
+2025-0919-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2025,10.0,10.0,414954.0,0.0,100.0
+2025-0243-USA,Natural,Meteorological,Storm,Tornado,USA,United States of America,Northern America,North America,2025,4.0,7.0,196.0,0.0,100.0
+2025-0929-UGA,Natural,Hydrological,Mass movement,Landslide (wet),UGA,Uganda,Sub-Saharan Africa,Africa,2025,10.0,40.0,235.0,0.0,100.0
+2025-0227-IRQ,Natural,Hydrological,Flood,Flood (General),IRQ,Iraq,Western Asia,Asia,2025,3.0,0.0,30000.0,0.0,100.0
+2025-0223-CHN,Natural,Geophysical,Earthquake,Ground movement,CHN,China,Eastern Asia,Asia,2025,3.0,0.0,2842.0,0.0,100.0
+2025-0943-EGY,Natural,Hydrological,Flood,Flood (General),EGY,Egypt,Northern Africa,Africa,2025,10.0,0.0,6000.0,0.0,100.0
+2025-0966-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2025,11.0,10.0,99291.0,0.0,100.0
+2025-0205-KOR,Natural,Climatological,Wildfire,Forest fire,KOR,Republic of Korea,Eastern Asia,Asia,2025,3.0,31.0,12089.0,800000.0,100.0
+2025-0970-GBR,Natural,Meteorological,Storm,Severe weather,GBR,United Kingdom of Great Britain and Northern Ireland,Northern Europe,Europe,2025,11.0,0.0,2055.0,0.0,100.0
+2025-0986-ALB,Natural,Meteorological,Storm,Severe weather,ALB,Albania,Southern Europe,Europe,2025,11.0,1.0,420.0,0.0,100.0
+2025-0987-SVN,Natural,Meteorological,Storm,Storm (General),SVN,Slovenia,Southern Europe,Europe,2025,11.0,0.0,0.0,0.0,100.0
+2025-0994-LKA,Natural,Hydrological,Mass movement,Landslide (wet),LKA,Sri Lanka,Southern Asia,Asia,2025,11.0,31.0,3007.0,0.0,100.0
+2025-0996-MYS,Natural,Hydrological,Flood,Flash flood,MYS,Malaysia,South-eastern Asia,Asia,2025,11.0,3.0,18700.0,0.0,100.0
+2025-0173-THA,Natural,Meteorological,Storm,Severe weather,THA,Thailand,South-eastern Asia,Asia,2025,3.0,0.0,4231.0,0.0,100.0
+2025-1000-IND,Natural,Meteorological,Storm,Tropical cyclone,IND,India,Southern Asia,Asia,2025,11.0,3.0,0.0,40000.0,100.0
+2025-0172-MYS,Natural,Hydrological,Flood,Flood (General),MYS,Malaysia,South-eastern Asia,Asia,2025,3.0,0.0,4555.0,0.0,100.0
+2025-1000-LKA,Natural,Meteorological,Storm,Tropical cyclone,LKA,Sri Lanka,Southern Asia,Asia,2025,11.0,823.0,1702737.0,4100000.0,100.0
+2025-0143-IND,Natural,Hydrological,Mass movement,Avalanche (wet),IND,India,Southern Asia,Asia,2025,2.0,8.0,219.0,0.0,100.0
+2025-0106-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,2.0,18.0,1045.0,1980000.0,100.0
+2025-1040-IRQ,Natural,Hydrological,Flood,Flood (General),IRQ,Iraq,Western Asia,Asia,2025,12.0,6.0,16249.0,0.0,100.0
+2025-1049-ISR,Natural,Meteorological,Storm,Severe weather,ISR,Israel,Western Asia,Asia,2025,12.0,0.0,0.0,0.0,100.0
+2025-0088-PHL,Natural,Hydrological,Flood,Flood (General),PHL,Philippines,South-eastern Asia,Asia,2025,2.0,7.0,123000.0,0.0,100.0
+2025-0086-CHL,Natural,Climatological,Wildfire,Wildfire (General),CHL,Chile,Latin America and the Caribbean,South America,2025,2.0,1.0,36663.0,0.0,100.0
+2025-1068-USA,Natural,Hydrological,Flood,Flood (General),USA,United States of America,Northern America,North America,2025,12.0,4.0,0.0,100000.0,100.0
+2025-1078-SYR,Natural,Meteorological,Storm,Blizzard/Winter storm,SYR,Syrian Arab Republic,Western Asia,Asia,2025,12.0,2.0,158000.0,0.0,100.0
+2025-0084-BOL,Natural,Hydrological,Flood,Flood (General),BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,South America,2025,2.0,68.0,3005000.0,0.0,100.0
+2025-0072-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2025,2.0,9.0,130.0,0.0,100.0
+2025-0048-ESP,Natural,Meteorological,Storm,Storm (General),ESP,Spain,Southern Europe,Europe,2025,1.0,1.0,0.0,0.0,100.0
+2026-0278-BRA,Natural,Hydrological,Flood,Flood (General),BRA,Brazil,Latin America and the Caribbean,South America,2026,4.0,0.0,1800.0,0.0,
+2026-0282-BGD,Natural,Meteorological,Storm,Severe weather,BGD,Bangladesh,Southern Asia,Asia,2026,4.0,14.0,12.0,0.0,
+2025-0037-IDN,Natural,Hydrological,Mass movement,Landslide (wet),IDN,Indonesia,South-eastern Asia,Asia,2025,1.0,26.0,13.0,0.0,100.0
+2025-0012-MOZ,Natural,Meteorological,Storm,Tropical cyclone,MOZ,Mozambique,Sub-Saharan Africa,Africa,2025,1.0,6.0,283338.0,0.0,100.0
+2025-0679-TWN,Natural,Meteorological,Storm,Tropical cyclone,TWN,Taiwan (Province of China),Eastern Asia,Asia,2025,8.0,1.0,100.0,0.0,100.0
+2025-0793-THA,Natural,Meteorological,Storm,Tropical cyclone,THA,Thailand,South-eastern Asia,Asia,2025,9.0,4.0,247500.0,0.0,100.0
+2025-0004-NPL,Natural,Geophysical,Earthquake,Ground movement,NPL,Nepal,Southern Asia,Asia,2025,1.0,0.0,83.0,0.0,100.0
+2025-0020-BOL,Natural,Meteorological,Storm,Severe weather,BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,South America,2025,1.0,23.0,80000.0,0.0,100.0
+2025-0068-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2025,1.0,5.0,1502.0,0.0,100.0
+2025-0113-BWA,Natural,Hydrological,Flood,Flash flood,BWA,Botswana,Sub-Saharan Africa,Africa,2025,2.0,9.0,190343.0,0.0,100.0
+2025-0115-PER,Natural,Hydrological,Flood,Flood (General),PER,Peru,Latin America and the Caribbean,South America,2025,2.0,0.0,150.0,0.0,100.0
+2025-0175-BEN,Natural,Meteorological,Storm,Severe weather,BEN,Benin,Sub-Saharan Africa,Africa,2025,3.0,0.0,1368.0,0.0,100.0
+2025-0182-USA,Natural,Meteorological,Storm,Tornado,USA,United States of America,Northern America,North America,2025,3.0,43.0,2878.0,9400000.0,100.0
+2025-0215-CRI,Natural,Geophysical,Volcanic activity,Volcanic activity (General),CRI,Costa Rica,Latin America and the Caribbean,North America,2025,4.0,0.0,518948.0,0.0,100.0
+2025-0223-THA,Natural,Geophysical,Earthquake,Ground movement,THA,Thailand,South-eastern Asia,Asia,2025,3.0,54.0,2351.0,0.0,100.0
+2025-0230-BIH,Natural,Hydrological,Flood,Flood (General),BIH,Bosnia and Herzegovina,Southern Europe,Europe,2025,3.0,0.0,3000.0,0.0,100.0
+2025-0261-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2025,4.0,3.0,325.0,0.0,100.0
+2025-0300-IND,Natural,Meteorological,Storm,Severe weather,IND,India,Southern Asia,Asia,2025,4.0,2.0,2502.0,0.0,100.0
+2025-0313-ISR,Natural,Climatological,Wildfire,Wildfire (General),ISR,Israel,Western Asia,Asia,2025,4.0,0.0,23.0,0.0,100.0
+2025-0317-IRN,Natural,Meteorological,Storm,Severe weather,IRN,Iran (Islamic Republic of),Southern Asia,Asia,2025,4.0,9.0,86.0,0.0,100.0
+2025-0328-IRN,Natural,Meteorological,Storm,Sand/Dust storm,IRN,Iran (Islamic Republic of),Southern Asia,Asia,2025,5.0,0.0,240.0,0.0,100.0
+2025-0347-COD,Natural,Hydrological,Flood,Flood (General),COD,Democratic Republic of the Congo,Sub-Saharan Africa,Africa,2025,5.0,154.0,10028.0,0.0,100.0
+2025-0363-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,5.0,20.0,4.0,0.0,100.0
+2025-0402-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2025,5.0,50.0,1441247.0,0.0,100.0
+2025-0416-PAK,Natural,Hydrological,Flood,Flash flood,PAK,Pakistan,Southern Asia,Asia,2025,6.0,1037.0,6901067.0,3000000.0,100.0
+2025-0441-IDN,Natural,Geophysical,Volcanic activity,Ash fall,IDN,Indonesia,South-eastern Asia,Asia,2025,6.0,0.0,2341.0,0.0,100.0
+2025-0471-GTM,Natural,Meteorological,Storm,Tropical cyclone,GTM,Guatemala,Latin America and the Caribbean,North America,2025,6.0,16.0,4726.0,0.0,100.0
+2025-0480-HKG,Natural,Hydrological,Flood,Flood (General),HKG,"China, Hong Kong Special Administrative Region",Eastern Asia,Asia,2025,7.0,0.0,0.0,0.0,100.0
+2025-0489-IRN,Natural,Meteorological,Storm,Sand/Dust storm,IRN,Iran (Islamic Republic of),Southern Asia,Asia,2025,6.0,0.0,1544.0,0.0,100.0
+2025-0506-NPL,Natural,Climatological,Glacial lake outburst flood,Glacial lake outburst flood,NPL,Nepal,Southern Asia,Asia,2025,7.0,18.0,5585.0,0.0,100.0
+2025-0509-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,7.0,4.0,1365.0,0.0,100.0
+2025-0521-CHL,Natural,Meteorological,Storm,Blizzard/Winter storm,CHL,Chile,Latin America and the Caribbean,South America,2025,6.0,0.0,0.0,0.0,100.0
+2025-0541-VEN,Natural,Meteorological,Storm,Severe weather,VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean,South America,2025,5.0,0.0,24095.0,0.0,100.0
+2025-0573-KOR,Natural,Hydrological,Flood,Flood (General),KOR,Republic of Korea,Eastern Asia,Asia,2025,7.0,28.0,14575.0,740000.0,100.0
+2025-0593-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,7.0,38.0,11138205.0,195000.0,100.0
+2025-0619-RUS,Natural,Geophysical,Earthquake,Tsunami,RUS,Russian Federation,Eastern Europe,Europe,2025,7.0,0.0,169.0,0.0,100.0
+2025-0632-ROU,Natural,Hydrological,Flood,Flood (General),ROU,Romania,Eastern Europe,Europe,2025,7.0,3.0,2500.0,0.0,100.0
+2025-0667-CPV,Natural,Hydrological,Flood,Flash flood,CPV,Cabo Verde,Sub-Saharan Africa,Africa,2025,8.0,17.0,119000.0,0.0,100.0
+2025-0671-TUR,Natural,Geophysical,Earthquake,Ground movement,TUR,Turkiye,Western Asia,Asia,2025,8.0,1.0,1513.0,10000.0,100.0
+2025-0687-KOR,Natural,Hydrological,Flood,Flood (General),KOR,Republic of Korea,Eastern Asia,Asia,2025,8.0,3.0,1000.0,20000.0,100.0
+2025-0690-IND,Natural,Hydrological,Flood,Flash flood,IND,India,Southern Asia,Asia,2025,8.0,98.0,50.0,0.0,100.0
+2025-0691-CHN,Natural,Hydrological,Flood,Flash flood,CHN,China,Eastern Asia,Asia,2025,8.0,18.0,0.0,0.0,100.0
+2025-0692-IDN,Natural,Geophysical,Earthquake,Ground movement,IDN,Indonesia,South-eastern Asia,Asia,2025,8.0,2.0,477.0,0.0,100.0
+2025-0710-THA,Natural,Meteorological,Storm,Tropical cyclone,THA,Thailand,South-eastern Asia,Asia,2025,8.0,12.0,6315.0,0.0,100.0
+2025-0721-BOL,Natural,Climatological,Wildfire,Wildfire (General),BOL,Bolivia (Plurinational State of),Latin America and the Caribbean,South America,2025,8.0,0.0,14000.0,0.0,100.0
+2025-0733-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,8.0,0.0,0.0,1100000.0,100.0
+2025-0734-USA,Natural,Meteorological,Storm,Tropical cyclone,USA,United States of America,Northern America,North America,2025,8.0,2.0,225.0,25000.0,100.0
+2025-0735-SDN,Natural,Hydrological,Flood,Flood (General),SDN,Sudan,Northern Africa,Africa,2025,8.0,32.0,10000.0,0.0,100.0
+2025-0754-YEM,Natural,Hydrological,Flood,Flash flood,YEM,Yemen,Western Asia,Asia,2025,8.0,82.0,455095.0,0.0,100.0
+2025-0764-SSD,Natural,Hydrological,Flood,Flood (General),SSD,South Sudan,Sub-Saharan Africa,Africa,2025,6.0,20.0,960000.0,0.0,100.0
+2025-0783-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,9.0,19.0,562.0,0.0,100.0
+2025-0793-HKG,Natural,Meteorological,Storm,Tropical cyclone,HKG,"China, Hong Kong Special Administrative Region",Eastern Asia,Asia,2025,9.0,0.0,975.0,0.0,100.0
+2025-0810-GMB,Natural,Hydrological,Flood,Flash flood,GMB,Gambia,Sub-Saharan Africa,Africa,2025,9.0,8.0,10767.0,0.0,100.0
+2025-0854-CUB,Natural,Meteorological,Storm,Tropical cyclone,CUB,Cuba,Latin America and the Caribbean,North America,2025,9.0,2.0,0.0,0.0,100.0
+2025-0854-DOM,Natural,Meteorological,Storm,Tropical cyclone,DOM,Dominican Republic,Latin America and the Caribbean,North America,2025,9.0,1.0,3000.0,0.0,100.0
+2025-0865-MEX,Natural,Hydrological,Flood,Flood (General),MEX,Mexico,Latin America and the Caribbean,North America,2025,10.0,107.0,211335.0,0.0,100.0
+2025-0867-ETH,Natural,Geophysical,Earthquake,Ground movement,ETH,Ethiopia,Sub-Saharan Africa,Africa,2025,10.0,1.0,43009.0,0.0,100.0
+2025-0878-GEO,Natural,Hydrological,Flood,Flood (General),GEO,Georgia,Western Asia,Asia,2025,9.0,0.0,20000.0,0.0,100.0
+2025-0881-TCD,Natural,Hydrological,Flood,Flood (General),TCD,Chad,Sub-Saharan Africa,Africa,2025,8.0,22.0,123019.0,0.0,100.0
+2025-0896-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,10.0,9.0,330001.0,0.0,100.0
+2025-0898-HND,Natural,Hydrological,Flood,Flood (General),HND,Honduras,Latin America and the Caribbean,North America,2025,10.0,16.0,34073.0,0.0,100.0
+2025-0935-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,11.0,8.0,11407.0,0.0,100.0
+2025-0955-BRA,Natural,Meteorological,Storm,Tornado,BRA,Brazil,Latin America and the Caribbean,South America,2025,11.0,7.0,750.0,22000.0,100.0
+2025-0979-THA,Natural,Hydrological,Flood,Flood (General),THA,Thailand,South-eastern Asia,Asia,2025,11.0,276.0,4000005.0,15600000.0,100.0
+2025-0981-IDN,Natural,Geophysical,Volcanic activity,Pyroclastic flow,IDN,Indonesia,South-eastern Asia,Asia,2025,11.0,0.0,531.0,0.0,100.0
+2025-0987-ITA,Natural,Meteorological,Storm,Storm (General),ITA,Italy,Southern Europe,Europe,2025,11.0,2.0,300.0,0.0,100.0
+2025-0998-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,11.0,2.0,937552.0,0.0,100.0
+2025-1007-CRI,Natural,Hydrological,Flood,Flood (General),CRI,Costa Rica,Latin America and the Caribbean,North America,2025,10.0,0.0,400000.0,0.0,100.0
+2025-1057-IRN,Natural,Climatological,Wildfire,Wildfire (General),IRN,Iran (Islamic Republic of),Southern Asia,Asia,2025,10.0,0.0,50000.0,0.0,100.0
+2025-1062-ARG,Natural,Meteorological,Storm,Severe weather,ARG,Argentina,Latin America and the Caribbean,South America,2025,12.0,0.0,1800.0,0.0,100.0
+2025-1063-IRN,Natural,Hydrological,Flood,Flood (General),IRN,Iran (Islamic Republic of),Southern Asia,Asia,2025,12.0,7.0,42131.0,0.0,100.0
+2025-1081-ZMB,Natural,Hydrological,Flood,Flood (General),ZMB,Zambia,Sub-Saharan Africa,Africa,2025,12.0,0.0,25000.0,0.0,100.0
+2025-1085-MWI,Natural,Meteorological,Storm,Severe weather,MWI,Malawi,Sub-Saharan Africa,Africa,2025,12.0,42.0,49313.0,0.0,100.0
+2025-9077-USA,Natural,Climatological,Drought,Drought,USA,United States of America,Northern America,North America,2025,1.0,89.0,0.0,3100000.0,100.0
+2026-0280-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2026,4.0,1.0,559.0,0.0,
+2025-9788-MDG,Natural,Climatological,Drought,Drought,MDG,Madagascar,Sub-Saharan Africa,Africa,2025,9.0,0.0,1200000.0,0.0,100.0
+2025-0710-MMR,Natural,Meteorological,Storm,Tropical cyclone,MMR,Myanmar,South-eastern Asia,Asia,2025,8.0,0.0,430.0,0.0,100.0
+2025-0002-USA,Natural,Meteorological,Storm,Blizzard/Winter storm,USA,United States of America,Northern America,North America,2025,1.0,12.0,31.0,50000.0,100.0
+2025-0008-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2025,1.0,31.0,4.0,53000000.0,100.0
+2025-0012-MDG,Natural,Meteorological,Storm,Tropical cyclone,MDG,Madagascar,Sub-Saharan Africa,Africa,2025,1.0,3.0,7028.0,0.0,100.0
+2025-0047-AUS,Natural,Climatological,Wildfire,Wildfire (General),AUS,Australia,Australia and New Zealand,Oceania,2025,1.0,0.0,260.0,0.0,100.0
+2025-0048-FRA,Natural,Meteorological,Storm,Storm (General),FRA,France,Western Europe,Europe,2025,1.0,0.0,1902.0,0.0,100.0
+2025-0052-CHL,Natural,Climatological,Wildfire,Wildfire (General),CHL,Chile,Latin America and the Caribbean,South America,2025,1.0,0.0,502.0,0.0,100.0
+2025-0062-MYS,Natural,Hydrological,Flood,Flood (General),MYS,Malaysia,South-eastern Asia,Asia,2025,1.0,5.0,12500.0,0.0,100.0
+2025-0128-MDG,Natural,Hydrological,Flood,Flood (General),MDG,Madagascar,Sub-Saharan Africa,Africa,2025,2.0,11.0,0.0,0.0,100.0
+2025-0142-GEO,Natural,Meteorological,Storm,Blizzard/Winter storm,GEO,Georgia,Western Asia,Asia,2025,2.0,3.0,28870.0,0.0,100.0
+2025-0162-COL,Natural,Hydrological,Mass movement,Landslide (wet),COL,Colombia,Latin America and the Caribbean,South America,2025,3.0,4.0,200.0,0.0,100.0
+2025-0195-USA,Natural,Climatological,Wildfire,Wildfire (General),USA,United States of America,Northern America,North America,2025,3.0,4.0,1811.0,0.0,100.0
+2025-0211-JPN,Natural,Climatological,Wildfire,Wildfire (General),JPN,Japan,Eastern Asia,Asia,2025,3.0,0.0,2802.0,0.0,100.0
+2025-0226-MWI,Natural,Hydrological,Flood,Flood (General),MWI,Malawi,Sub-Saharan Africa,Africa,2025,1.0,39.0,181270.0,0.0,100.0
+2025-0230-HRV,Natural,Hydrological,Flood,Flood (General),HRV,Croatia,Southern Europe,Europe,2025,3.0,0.0,0.0,0.0,100.0
+2025-0248-TJK,Natural,Geophysical,Earthquake,Ground movement,TJK,Tajikistan,Central Asia,Asia,2025,4.0,1.0,4020.0,0.0,100.0
+2025-0249-NPL,Natural,Meteorological,Storm,Severe weather,NPL,Nepal,Southern Asia,Asia,2025,4.0,10.0,12.0,0.0,100.0
+2025-0253-NAM,Natural,Hydrological,Flood,Flood (General),NAM,Namibia,Sub-Saharan Africa,Africa,2025,3.0,16.0,0.0,0.0,100.0
+2025-0277-SPI,Natural,Meteorological,Storm,Storm (General),SPI,Canary Islands,Northern Africa,Africa,2025,4.0,0.0,0.0,0.0,100.0
+2025-0346-SOM,Natural,Hydrological,Flood,Flood (General),SOM,Somalia,Sub-Saharan Africa,Africa,2025,5.0,14.0,84010.0,0.0,100.0
+2025-0366-USA,Natural,Meteorological,Storm,Severe weather,USA,United States of America,Northern America,North America,2025,5.0,1.0,0.0,0.0,100.0
+2025-0373-TZA,Natural,Hydrological,Flood,Flood (General),TZA,United Republic of Tanzania,Sub-Saharan Africa,Africa,2025,5.0,26.0,3150.0,0.0,100.0
+2025-0385-PHL,Natural,Meteorological,Storm,Severe weather,PHL,Philippines,South-eastern Asia,Asia,2025,5.0,0.0,233945.0,0.0,100.0
+2025-0387-CIV,Natural,Hydrological,Mass movement,Landslide (wet),CIV,Côte d’Ivoire,Sub-Saharan Africa,Africa,2025,5.0,12.0,7.0,0.0,100.0
+2025-0402-BGD,Natural,Hydrological,Flood,Flood (General),BGD,Bangladesh,Southern Asia,Asia,2025,5.0,5.0,0.0,0.0,100.0
+2025-0418-TUR,Natural,Climatological,Wildfire,Wildfire (General),TUR,Turkiye,Western Asia,Asia,2025,6.0,2.0,1194.0,0.0,100.0
+2025-0451-IND,Natural,Meteorological,Storm,Severe weather,IND,India,Southern Asia,Asia,2025,6.0,27.0,33584.0,0.0,100.0
+2025-0466-TWN,Natural,Meteorological,Storm,Tropical cyclone,TWN,Taiwan (Province of China),Eastern Asia,Asia,2025,7.0,2.0,330.0,82000.0,100.0
+2025-0471-MEX,Natural,Meteorological,Storm,Tropical cyclone,MEX,Mexico,Latin America and the Caribbean,North America,2025,6.0,1.0,150.0,213000.0,100.0
+2025-0499-GTM,Natural,Geophysical,Earthquake,Ground movement,GTM,Guatemala,Latin America and the Caribbean,North America,2025,7.0,9.0,14550.0,0.0,100.0
+2025-0502-BGD,Natural,Hydrological,Flood,Flood (General),BGD,Bangladesh,Southern Asia,Asia,2025,7.0,0.0,15350.0,0.0,100.0
+2025-0593-HKG,Natural,Meteorological,Storm,Tropical cyclone,HKG,"China, Hong Kong Special Administrative Region",Eastern Asia,Asia,2025,7.0,0.0,26.0,255000.0,100.0
+2025-0598-THA,Natural,Meteorological,Storm,Severe weather,THA,Thailand,South-eastern Asia,Asia,2025,7.0,0.0,5537.0,0.0,100.0
+2025-0601-ETH,Natural,Meteorological,Storm,Severe weather,ETH,Ethiopia,Sub-Saharan Africa,Africa,2025,6.0,1.0,38624.0,0.0,100.0
+2025-0607-TUR,Natural,Climatological,Wildfire,Wildfire (General),TUR,Turkiye,Western Asia,Asia,2025,7.0,10.0,14.0,0.0,100.0
+2025-0669-PRT,Natural,Climatological,Wildfire,Wildfire (General),PRT,Portugal,Southern Europe,Europe,2025,8.0,3.0,246.0,0.0,100.0
+2025-0751-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2025,8.0,52.0,400000.0,0.0,100.0
+2025-0799-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,9.0,1.0,227.0,0.0,100.0
+2025-0812-AZO,Natural,Meteorological,Storm,Storm (General),AZO,Azores Islands,Southern Europe,Europe,2025,9.0,0.0,600.0,0.0,100.0
+2025-0815-VEN,Natural,Geophysical,Earthquake,Ground movement,VEN,Venezuela (Bolivarian Republic of),Latin America and the Caribbean,South America,2025,9.0,0.0,210.0,0.0,100.0
+2025-0822-CHN,Natural,Geophysical,Earthquake,Ground movement,CHN,China,Eastern Asia,Asia,2025,9.0,0.0,12995.0,0.0,100.0
+2025-0844-PHL,Natural,Geophysical,Earthquake,Ground movement,PHL,Philippines,South-eastern Asia,Asia,2025,9.0,79.0,755292.0,100000.0,100.0
+2025-0851-NGA,Natural,Hydrological,Flood,Flood (General),NGA,Nigeria,Sub-Saharan Africa,Africa,2025,6.0,238.0,400826.0,30000.0,100.0
+2025-0854-PRI,Natural,Meteorological,Storm,Tropical cyclone,PRI,Puerto Rico,Latin America and the Caribbean,North America,2025,9.0,1.0,0.0,0.0,100.0
+2025-0858-NPL,Natural,Hydrological,Flood,Flood (General),NPL,Nepal,Southern Asia,Asia,2025,10.0,57.0,20342.0,0.0,100.0
+2025-0859-IND,Natural,Hydrological,Flood,Flood (General),IND,India,Southern Asia,Asia,2025,10.0,32.0,2513.0,2200.0,100.0
+2025-0876-BGD,Natural,Meteorological,Storm,Severe weather,BGD,Bangladesh,Southern Asia,Asia,2025,10.0,0.0,10100.0,50000.0,100.0
+2025-0879-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,9.0,1.0,314000.0,0.0,100.0
+2025-0896-VNM,Natural,Meteorological,Storm,Tropical cyclone,VNM,Viet Nam,South-eastern Asia,Asia,2025,10.0,1.0,696.0,0.0,100.0
+2025-0922-IND,Natural,Meteorological,Storm,Tropical cyclone,IND,India,Southern Asia,Asia,2025,10.0,8.0,1800000.0,600000.0,100.0
+2025-0935-PHL,Natural,Meteorological,Storm,Tropical cyclone,PHL,Philippines,South-eastern Asia,Asia,2025,11.0,372.0,5459360.0,0.0,100.0
+2025-0936-IDN,Natural,Hydrological,Flood,Flash flood,IDN,Indonesia,South-eastern Asia,Asia,2025,11.0,23.0,23.0,0.0,100.0
+2025-0937-KEN,Natural,Hydrological,Mass movement,Landslide (wet),KEN,Kenya,Sub-Saharan Africa,Africa,2025,11.0,51.0,6327.0,0.0,100.0
+2025-0941-PNG,Natural,Hydrological,Mass movement,Landslide (wet),PNG,Papua New Guinea,Melanesia,Oceania,2025,10.0,21.0,0.0,0.0,100.0
+2025-0961-IDN,Natural,Hydrological,Mass movement,Landslide (wet),IDN,Indonesia,South-eastern Asia,Asia,2025,11.0,51.0,578.0,0.0,100.0
+2025-1041-BRA,Natural,Meteorological,Storm,Severe weather,BRA,Brazil,Latin America and the Caribbean,South America,2025,12.0,0.0,300.0,0.0,100.0
+2025-1047-MYS,Natural,Hydrological,Flood,Flood (General),MYS,Malaysia,South-eastern Asia,Asia,2025,12.0,0.0,2103.0,0.0,100.0
+2025-1053-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,12.0,0.0,15745.0,0.0,100.0
+2025-1061-IDN,Natural,Hydrological,Flood,Flood (General),IDN,Indonesia,South-eastern Asia,Asia,2025,12.0,0.0,2000.0,0.0,100.0
+2026-0318-VNM,Natural,Meteorological,Storm,Severe weather,VNM,Viet Nam,South-eastern Asia,Asia,2026,5.0,0.0,8320.0,0.0,
