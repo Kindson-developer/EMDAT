@@ -1,2 +1,2 @@
-python3 EMDAT_2026.py
+python3 emdat_app.py
 https://localhost:8000/
